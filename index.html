@@ -1,0 +1,1881 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>LexiCore — English SRS Trainer (Pro)</title>
+
+  <link rel="manifest" href="./manifest.webmanifest">
+  <meta name="theme-color" content="#0b1020">
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Cdefs%3E%3CradialGradient id='g' cx='35%25' cy='30%25' r='70%25'%3E%3Cstop offset='0%25' stop-color='%23ffffff' stop-opacity='.8'/%3E%3Cstop offset='55%25' stop-color='%23ffffff' stop-opacity='0'/%3E%3C/radialGradient%3E%3ClinearGradient id='b' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%236aa7ff'/%3E%3Cstop offset='100%25' stop-color='%237c5cff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='512' height='512' rx='128' fill='url(%23b)'/%3E%3Ccircle cx='180' cy='160' r='95' fill='url(%23g)'/%3E%3Cpath d='M140 340c0-72 58-130 130-130s130 58 130 130' fill='none' stroke='%23ffffff' stroke-opacity='.85' stroke-width='44' stroke-linecap='round'/%3E%3C/svg%3E">
+  <style>
+    :root{
+      --bg0:#0b1020;
+      --bg1:#0f1731;
+      --card:#101a38cc;
+      --card2:#0e1632cc;
+      --stroke:#ffffff14;
+      --text:#eaf0ff;
+      --muted:#b7c3ffcc;
+      --muted2:#9fb0ff99;
+      --accent:#6aa7ff;
+      --accent2:#7c5cff;
+      --good:#2ad48f;
+      --mid:#ffcc66;
+      --bad:#ff6b6b;
+      --shadow: 0 14px 40px rgba(0,0,0,.35);
+      --radius: 18px;
+      --radius2: 14px;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+      --sans: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      --focus: 0 0 0 3px rgba(106,167,255,.25);
+    }
+    [data-theme="light"]{
+      --bg0:#f5f7ff;
+      --bg1:#eef2ff;
+      --card:#ffffffcc;
+      --card2:#ffffffcc;
+      --stroke:#0b102018;
+      --text:#0b1020;
+      --muted:#23315acc;
+      --muted2:#23315a99;
+      --accent:#2f6fff;
+      --accent2:#7c5cff;
+      --shadow: 0 12px 30px rgba(0,0,0,.12);
+      --focus: 0 0 0 3px rgba(47,111,255,.18);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:var(--sans);
+      color:var(--text);
+      background:
+        radial-gradient(1200px 800px at 20% 10%, rgba(124,92,255,.35), transparent 60%),
+        radial-gradient(900px 600px at 80% 20%, rgba(106,167,255,.35), transparent 55%),
+        linear-gradient(180deg, var(--bg0), var(--bg1));
+      overflow-x:hidden;
+    }
+    button, input, select, textarea{ font:inherit; color:inherit; }
+    .wrap{ max-width:1180px; margin:0 auto; padding:26px 18px 40px; }
+    .topbar{ display:flex; align-items:center; justify-content:space-between; gap:14px; margin-bottom:18px; flex-wrap:wrap; }
+    .brand{ display:flex; align-items:center; gap:12px; user-select:none; }
+    .logo{
+      width:42px; height:42px; border-radius:14px;
+      background:
+        radial-gradient(12px 12px at 35% 30%, rgba(255,255,255,.75), transparent 60%),
+        linear-gradient(135deg, var(--accent), var(--accent2));
+      box-shadow: var(--shadow);
+      border:1px solid var(--stroke);
+    }
+    .brand h1{ margin:0; font-size:18px; letter-spacing:.3px; line-height:1.1; }
+    .brand .sub{ margin:2px 0 0; font-size:12.5px; color:var(--muted); }
+    .actions{ display:flex; align-items:center; gap:10px; flex-wrap:wrap; justify-content:flex-end; }
+    .pill{
+      display:inline-flex; align-items:center; gap:8px;
+      padding:9px 12px; border-radius:999px;
+      border:1px solid var(--stroke);
+      background:linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.02));
+      box-shadow: 0 8px 22px rgba(0,0,0,.18);
+      backdrop-filter: blur(10px);
+      white-space:nowrap;
+    }
+    [data-theme="light"] .pill{
+      background:linear-gradient(180deg, rgba(0,0,0,.02), rgba(0,0,0,.01));
+      box-shadow: 0 8px 18px rgba(0,0,0,.08);
+    }
+    .pill .k{ font-size:12px; color:var(--muted2); }
+    .pill .v{ font-weight:800; font-variant-numeric: tabular-nums; }
+
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center; gap:8px;
+      padding:10px 12px; border-radius:12px;
+      border:1px solid var(--stroke);
+      background: linear-gradient(180deg, rgba(255,255,255,.08), rgba(255,255,255,.03));
+      box-shadow: 0 10px 26px rgba(0,0,0,.20);
+      cursor:pointer;
+      transition: transform .12s ease, filter .12s ease, background .12s ease;
+      user-select:none; white-space:nowrap;
+    }
+    .btn:hover{ transform: translateY(-1px); filter: brightness(1.05); }
+    .btn:active{ transform: translateY(0px) scale(.99); }
+    .btn:focus{ outline:none; box-shadow: var(--shadow), var(--focus); }
+    .btn.primary{
+      border-color: rgba(106,167,255,.35);
+      background: linear-gradient(135deg, rgba(106,167,255,.28), rgba(124,92,255,.24));
+    }
+    .btn.ghost{ background: transparent; box-shadow:none; }
+    .btn.good{ border-color: rgba(42,212,143,.40); }
+    .btn.mid{ border-color: rgba(255,204,102,.40); }
+    .btn.bad{ border-color: rgba(255,107,107,.40); }
+    .danger{ border-color: rgba(255,107,107,.35)!important; }
+
+    .grid{ display:grid; grid-template-columns: 380px 1fr; gap:14px; }
+    @media (max-width: 980px){ .grid{ grid-template-columns:1fr; } }
+
+    .card{
+      border:1px solid var(--stroke);
+      border-radius: 18px;
+      background: linear-gradient(180deg, var(--card), var(--card2));
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(12px);
+      overflow:hidden;
+    }
+    .card .hd{
+      padding:14px 14px 12px;
+      display:flex; align-items:center; justify-content:space-between; gap:12px;
+      border-bottom:1px solid var(--stroke);
+      flex-wrap:wrap;
+    }
+    .card .hd h2{ margin:0; font-size:14px; letter-spacing:.25px; }
+    .card .bd{ padding:14px; }
+
+    .tabs{ display:flex; gap:8px; padding:10px 14px 0; flex-wrap:wrap; }
+    .tab{
+      padding:9px 11px; border-radius:999px;
+      border:1px solid var(--stroke);
+      background: rgba(255,255,255,.04);
+      cursor:pointer; font-size:12.5px;
+      color:var(--muted); user-select:none;
+    }
+    .tab.active{
+      color:var(--text);
+      border-color: rgba(106,167,255,.35);
+      background: linear-gradient(135deg, rgba(106,167,255,.18), rgba(124,92,255,.16));
+    }
+
+    .row{ display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+    .col{ display:flex; flex-direction:column; gap:10px; }
+    .sp{ justify-content:space-between; }
+    .divider{ height:1px; background: var(--stroke); margin: 12px 0; }
+    .hint{ font-size:12px; color:var(--muted2); line-height:1.35; }
+
+    .field{ display:flex; flex-direction:column; gap:6px; width:100%; }
+    .field label{ font-size:12px; color:var(--muted2); }
+    .input, .select, .textarea{
+      width:100%;
+      padding:10px 11px;
+      border-radius: 12px;
+      border:1px solid var(--stroke);
+      background: rgba(255,255,255,.06);
+      outline:none;
+      transition: box-shadow .12s ease, border-color .12s ease, background .12s ease;
+    }
+    [data-theme="light"] .input,[data-theme="light"] .select,[data-theme="light"] .textarea{
+      background: rgba(0,0,0,.03);
+    }
+    .input:focus, .select:focus, .textarea:focus{ box-shadow: var(--focus); border-color: rgba(106,167,255,.35); }
+    .textarea{ min-height: 84px; resize: vertical; }
+
+    .kpi{ display:grid; grid-template-columns: repeat(3, 1fr); gap:10px; }
+    @media (max-width: 520px){ .kpi{ grid-template-columns:1fr; } }
+    .kpi .box{
+      padding:12px; border-radius: 16px;
+      border:1px solid var(--stroke);
+      background: rgba(255,255,255,.04);
+    }
+    .kpi .box .t{ font-size:12px; color:var(--muted2); }
+    .kpi .box .n{ margin-top:4px; font-weight:900; font-size:18px; font-variant-numeric: tabular-nums; }
+
+    .practice{ display:flex; flex-direction:column; gap:12px; }
+    .prompt{
+      padding:14px; border-radius: 18px;
+      border:1px solid var(--stroke);
+      background: rgba(255,255,255,.04);
+    }
+    .prompt .top{ display:flex; align-items:flex-start; justify-content:space-between; gap:10px; flex-wrap:wrap; }
+    .prompt .q{
+      font-size:20px; font-weight:900;
+      letter-spacing:.2px; line-height:1.2; margin:0; word-break: break-word;
+    }
+    .meta{ margin-top:6px; font-size:12px; color:var(--muted); display:flex; gap:10px; flex-wrap:wrap; }
+    .badge{
+      padding:5px 9px; border-radius: 999px;
+      border:1px solid var(--stroke);
+      background: rgba(255,255,255,.04);
+      font-size:12px; color:var(--muted);
+      white-space:nowrap;
+    }
+    .badge.leech{ border-color: rgba(255,107,107,.45); color: rgba(255,170,170,.95); }
+    .badge.new{ border-color: rgba(255,204,102,.45); color: rgba(255,232,190,.95); }
+
+    .reveal{
+      padding:12px 14px; border-radius: 16px;
+      border:1px dashed rgba(255,255,255,.20);
+      background: rgba(0,0,0,.08);
+      color: var(--text);
+      display:none; line-height:1.4;
+      white-space:pre-wrap;
+    }
+    [data-theme="light"] .reveal{ background: rgba(0,0,0,.04); }
+    .reveal.show{ display:block; }
+
+    .choiceGrid{ display:grid; grid-template-columns: 1fr 1fr; gap:10px; }
+    @media (max-width: 720px){ .choiceGrid{ grid-template-columns:1fr; } }
+    .choice{
+      text-align:left; padding:12px 12px;
+      border-radius:16px; border:1px solid var(--stroke);
+      background: rgba(255,255,255,.04);
+      cursor:pointer;
+      transition: transform .12s ease, filter .12s ease, border-color .12s ease;
+    }
+    .choice:hover{ transform: translateY(-1px); filter: brightness(1.05); }
+    .choice.correct{ border-color: rgba(42,212,143,.55); }
+    .choice.wrong{ border-color: rgba(255,107,107,.55); }
+
+    .gradeRow{ display:flex; gap:10px; flex-wrap:wrap; align-items:center; justify-content:space-between; }
+    .gradeBtns{ display:flex; gap:10px; flex-wrap:wrap; }
+
+    .list{ display:flex; flex-direction:column; gap:10px; }
+    .item{
+      padding:12px; border-radius: 16px;
+      border:1px solid var(--stroke);
+      background: rgba(255,255,255,.04);
+      display:flex; gap:10px;
+      align-items:flex-start; justify-content:space-between;
+    }
+    .item .l{ min-width:0; }
+    .item .w{ font-weight:900; margin:0; font-size:14.5px; line-height:1.25; word-break: break-word; }
+    .item .tr{ margin:6px 0 0; color:var(--muted); font-size:12.5px; line-height:1.35; word-break: break-word; }
+    .item .r{ display:flex; gap:8px; flex-wrap:wrap; align-items:center; justify-content:flex-end; }
+    .mini{
+      padding:7px 9px; border-radius:12px;
+      border:1px solid var(--stroke);
+      background: rgba(255,255,255,.03);
+      cursor:pointer; font-size:12px; user-select:none;
+    }
+    .mini:hover{ filter: brightness(1.05); }
+    .mono{ font-family: var(--mono); }
+    .footerNote{ font-size:12px; color:var(--muted2); margin-top:10px; line-height:1.4; }
+
+    .toast{
+      position: fixed; left: 50%; bottom: 18px;
+      transform: translateX(-50%);
+      padding:10px 12px; border-radius: 999px;
+      border:1px solid var(--stroke);
+      background: rgba(10,14,28,.72);
+      backdrop-filter: blur(10px);
+      box-shadow: var(--shadow);
+      color: var(--text); font-size: 12.5px;
+      opacity:0; pointer-events:none;
+      transition: opacity .16s ease, transform .16s ease;
+      z-index: 50; max-width: 92vw; white-space: nowrap; overflow:hidden; text-overflow: ellipsis;
+    }
+    [data-theme="light"] .toast{ background: rgba(255,255,255,.85); }
+    .toast.show{ opacity:1; transform: translateX(-50%) translateY(-2px); }
+  </style>
+</head>
+
+<body>
+  <div class="wrap" id="app" data-theme="dark">
+    <div class="topbar">
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <h1>LexiCore</h1>
+          <div class="sub">English SRS Trainer — Pro: Leech + Strict check + Daily plan + PWA offline</div>
+        </div>
+      </div>
+
+      <div class="actions">
+        <div class="pill" title="Daily plan progress">
+          <span class="k">План:</span>
+          <span class="v" id="planDone">0</span>
+          <span class="k">/</span>
+          <span class="v" id="planTotal">30</span>
+          <span class="k">• New</span><span class="v" id="planNewDone">0</span><span class="k">/</span><span class="v" id="planNew">10</span>
+          <span class="k">• Review</span><span class="v" id="planRevDone">0</span><span class="k">/</span><span class="v" id="planRev">20</span>
+        </div>
+
+        <button class="btn ghost" id="themeBtn" title="Сменить тему"><span aria-hidden="true">◐</span> Тема</button>
+        <button class="btn" id="installBtn" title="Установить как приложение" style="display:none">⬇ Установить</button>
+        <button class="btn" id="exportBtn" title="Экспортировать (JSON)">⤓ Экспорт</button>
+        <button class="btn" id="importBtn" title="Импортировать (JSON)">⤒ Импорт</button>
+      </div>
+    </div>
+
+    <div class="grid">
+      <!-- LEFT -->
+      <div class="card">
+        <div class="hd">
+          <h2>База</h2>
+          <button class="btn primary" id="addBtn">＋ Добавить</button>
+        </div>
+
+        <div class="tabs" id="tabs">
+          <div class="tab active" data-tab="practice">Практика</div>
+          <div class="tab" data-tab="library">Список</div>
+          <div class="tab" data-tab="settings">Настройки</div>
+        </div>
+
+        <div class="bd" id="leftBody">
+          <!-- PRACTICE -->
+          <div class="col" data-pane="practice">
+            <div class="kpi">
+              <div class="box"><div class="t">К повторению</div><div class="n" id="dueCount">0</div></div>
+              <div class="box"><div class="t">Новые</div><div class="n" id="newCount">0</div></div>
+              <div class="box"><div class="t">Leeches</div><div class="n" id="leechCount">0</div></div>
+            </div>
+
+            <div class="divider"></div>
+
+            <div class="row sp">
+              <div class="field" style="flex:1; min-width:180px">
+                <label>Дека</label>
+                <select class="select" id="deckSelect"></select>
+              </div>
+
+              <div class="field" style="flex:1; min-width:180px">
+                <label>Режим</label>
+                <select class="select" id="modeSelect">
+                  <option value="type_en">Ввод: English (по переводу)</option>
+                  <option value="type_ru">Ввод: Русский (по слову)</option>
+                  <option value="mcq_en">Выбор: English (по переводу)</option>
+                  <option value="mcq_ru">Выбор: Русский (по слову)</option>
+                  <option value="flip">Флеш-карты</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="row sp">
+              <div class="field" style="flex:1; min-width:180px">
+                <label>Теги (фильтр)</label>
+                <input class="input" id="tagFilter" placeholder="например: food, IT, travel" />
+              </div>
+
+              <div class="field" style="flex:1; min-width:180px">
+                <label>Сессия</label>
+                <select class="select" id="sessionSelect">
+                  <option value="daily">Daily plan (new + review)</option>
+                  <option value="due">Только к повторению (SRS)</option>
+                  <option value="mixed">Смешанная</option>
+                  <option value="new">Только новые</option>
+                  <option value="all">Все</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="row">
+              <button class="btn primary" id="startBtn" style="flex:1">▶ Начать / Следующая</button>
+              <button class="btn" id="shuffleBtn" title="Перемешать очередь">⟲ Очередь</button>
+            </div>
+
+            <div class="footerNote">
+              Горячие клавиши: <span class="mono">Space</span> — next, <span class="mono">A</span> — answer, <span class="mono">1/2/3</span> — hard/ok/easy.
+            </div>
+          </div>
+
+          <!-- LIBRARY -->
+          <div class="col" data-pane="library" style="display:none">
+            <div class="row sp">
+              <div class="field" style="flex:1; min-width:180px">
+                <label>Поиск</label>
+                <input class="input" id="searchInput" placeholder="word / translation / tag / deck / example ..." />
+              </div>
+              <div class="field" style="width:150px">
+                <label>Сортировка</label>
+                <select class="select" id="sortSelect">
+                  <option value="due">Сначала к повторению</option>
+                  <option value="newest">Сначала новые</option>
+                  <option value="az">A → Z</option>
+                  <option value="leech">Leeches сверху</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="divider"></div>
+            <div class="list" id="cardList"></div>
+          </div>
+
+          <!-- SETTINGS -->
+          <div class="col" data-pane="settings" style="display:none">
+            <div class="field">
+              <label>Daily plan: New per day</label>
+              <input class="input" id="newPerDay" type="number" min="0" max="200" />
+            </div>
+            <div class="field">
+              <label>Daily plan: Reviews per day</label>
+              <input class="input" id="revPerDay" type="number" min="0" max="400" />
+            </div>
+
+            <div class="divider"></div>
+
+            <div class="field">
+              <label>Строгость проверки (опечатки)</label>
+              <select class="select" id="typoSelect">
+                <option value="strict">Strict (почти без опечаток)</option>
+                <option value="balanced">Balanced (рекомендуется)</option>
+                <option value="lenient">Lenient (много опечаток допустимо)</option>
+              </select>
+              <div class="hint">Проверка использует нормализацию + Levenshtein + варианты ответа.</div>
+            </div>
+
+            <div class="field">
+              <label>Авто-озвучка (English)</label>
+              <select class="select" id="ttsSelect">
+                <option value="off">Выключено</option>
+                <option value="on">Включено</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label>MCQ (кол-во вариантов)</label>
+              <select class="select" id="mcqSelect">
+                <option value="4">4</option>
+                <option value="6">6</option>
+                <option value="8">8</option>
+              </select>
+            </div>
+
+            <div class="divider"></div>
+
+            <button class="btn danger" id="wipeBtn">🗑 Сбросить всё (осторожно)</button>
+            <div class="footerNote">
+              Перед сбросом сделай экспорт JSON.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT -->
+      <div class="card">
+        <div class="hd">
+          <h2 id="rightTitle">Практика</h2>
+          <div class="row">
+            <span class="badge" id="queueBadge">Очередь: 0</span>
+            <span class="badge" id="deckBadge">Deck: All</span>
+          </div>
+        </div>
+
+        <div class="bd">
+          <div class="practice" id="practicePane">
+            <div class="prompt">
+              <div class="top">
+                <div style="min-width:0">
+                  <p class="q" id="qText">Нажми “Начать”, чтобы начать тренировку.</p>
+                  <div class="meta" id="qMeta"></div>
+                </div>
+
+                <div class="row" style="justify-content:flex-end">
+                  <button class="btn" id="speakBtn" title="Озвучить (English)">🔊</button>
+                  <button class="btn" id="showBtn" title="Показать ответ">👁 Ответ</button>
+                </div>
+              </div>
+
+              <div class="reveal" id="revealBox"></div>
+            </div>
+
+            <div id="answerArea"></div>
+
+            <div class="gradeRow">
+              <div class="hint" id="gradeHint">Оцени результат (влияет на интервалы)</div>
+              <div class="gradeBtns">
+                <button class="btn bad" id="gradeBad">Тяжело</button>
+                <button class="btn mid" id="gradeMid">Норм</button>
+                <button class="btn good" id="gradeGood">Легко</button>
+              </div>
+            </div>
+
+            <div class="footerNote" id="sessionNote"></div>
+          </div>
+
+          <!-- EDITOR -->
+          <div class="practice" id="editorPane" style="display:none">
+            <div class="prompt">
+              <div class="top">
+                <div>
+                  <p class="q" id="editTitle">Новая карточка</p>
+                  <div class="meta">
+                    <span class="badge">Поля: EN/RU + пример + перевод примера + collocations + irregular + варианты</span>
+                  </div>
+                </div>
+                <div class="row">
+                  <button class="btn" id="closeEditor">✕</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="field" style="flex:1; min-width:240px">
+                <label>English</label>
+                <input class="input" id="enInput" placeholder="например: accountable" />
+              </div>
+              <div class="field" style="flex:1; min-width:240px">
+                <label>Русский перевод</label>
+                <input class="input" id="ruInput" placeholder="например: ответственный; подотчётный" />
+              </div>
+            </div>
+
+
+
+            <div class="row">
+              <div class="field" style="flex:1; min-width:240px">
+                <label>Collocations (через ;)</label>
+                <input class="input" id="colInput" placeholder="take responsibility; hold accountable; accountable for" />
+              </div>
+              <div class="field" style="flex:1; min-width:240px">
+                <label>Irregular forms (если нужно)</label>
+                <input class="input" id="irrInput" placeholder="go–went–gone / write–wrote–written" />
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="field" style="flex:1; min-width:240px">
+                <label>Acceptable answers / variants (через ;)</label>
+                <input class="input" id="altInput" placeholder="например: responsible; answerable" />
+              </div>
+              <div class="field" style="flex:1; min-width:240px">
+                <label>Теги (через запятую)</label>
+                <input class="input" id="tagsInput" placeholder="IELTS, work, IT" />
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="field" style="flex:1; min-width:240px">
+                <label>Пример (EN)</label>
+                <input class="input" id="exInput" placeholder="I’m accountable for the final result." />
+              </div>
+              <div class="field" style="flex:1; min-width:240px">
+                <label>Перевод примера (RU)</label>
+                <input class="input" id="exRuInput" placeholder="Перевод примера на русский..." />
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="field" style="flex:1; min-width:240px">
+                <label>Дека</label>
+                <input class="input" id="deckInput" placeholder="General / IELTS / IT" />
+              </div>
+            </div>
+
+            <div class="field">
+              <label>Заметки</label>
+              <textarea class="textarea" id="noteInput" placeholder="что путаешь, нюансы употребления, контекст..."></textarea>
+            </div>
+
+            <div class="row sp">
+              <button class="btn danger" id="deleteBtn" style="display:none">🗑 Удалить</button>
+              <div class="row">
+                <button class="btn" id="saveBtn">💾 Сохранить</button>
+                <button class="btn primary" id="saveStartBtn">▶ Сохранить и начать</button>
+              </div>
+            </div>
+
+            <div class="footerNote">
+              Leech detection: если карточка часто “ломается” (ошибки/сброс интервалов), она помечается как Leech и будет чаще попадать в план.
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="toast" id="toast"></div>
+    <input type="file" id="fileInput" accept="application/json" style="display:none" />
+  </div>
+
+<script>
+(() => {
+  // ---------------------------
+  // PWA: SW register + Install prompt
+  // ---------------------------
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+      navigator.serviceWorker.register("./sw.js").catch(()=>{});
+    });
+  }
+  let deferredPrompt = null;
+  window.addEventListener("beforeinstallprompt", (e) => {
+    e.preventDefault();
+    deferredPrompt = e;
+    const btn = document.querySelector("#installBtn");
+    btn.style.display = "";
+    btn.onclick = async () => {
+      try{
+        deferredPrompt.prompt();
+        await deferredPrompt.userChoice;
+      } finally {
+        deferredPrompt = null;
+        btn.style.display = "none";
+      }
+    };
+  });
+
+  // ---------------------------
+  // Helpers
+  // ---------------------------
+  const KEY = "lexicore.pro.v1";
+  const DAY_KEY = "lexicore.pro.day";
+  const ui = (s) => document.querySelector(s);
+
+  const now = () => Date.now();
+  const dayStart = (ts=Date.now()) => { const d=new Date(ts); d.setHours(0,0,0,0); return d.getTime(); };
+  const clamp = (n,a,b)=>Math.max(a,Math.min(b,n));
+  const uid = () => "c_" + Math.random().toString(16).slice(2) + "_" + Date.now().toString(16);
+
+  const state = {
+    data: null,
+    queue: [],
+    current: null,
+    tab: "practice",
+    editorId: null
+  };
+
+  function toast(msg){
+    const t = ui("#toast");
+    t.textContent = msg;
+    t.classList.add("show");
+    clearTimeout(toast._tm);
+    toast._tm = setTimeout(()=>t.classList.remove("show"), 1400);
+  }
+
+  function escapeHtml(s){
+    return (s||"").replace(/[&<>"']/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
+  }
+
+  function unique(arr){
+    const s=new Set(); const out=[];
+    for(const x of arr){
+      const k=(x||"").toLowerCase();
+      if(!k || s.has(k)) continue;
+      s.add(k); out.push(x);
+    }
+    return out;
+  }
+
+  function shuffle(a){
+    const arr=a.slice();
+    for(let i=arr.length-1;i>0;i--){
+      const j=Math.floor(Math.random()*(i+1));
+      [arr[i],arr[j]]=[arr[j],arr[i]];
+    }
+    return arr;
+  }
+
+  // ---------------------------
+  // Data model (cards)
+  // ---------------------------
+  function seedCard({
+    en, ru="", ex="", exRu="", tags=[], deck="General", note="",
+    collocations="", irregular="", alts=""
+  }){
+    const t = now();
+    return {
+      id: uid(),
+      en, ru, ex, exRu, note,
+      tags: Array.isArray(tags) ? tags : (tags||"").split(",").map(s=>s.trim()).filter(Boolean),
+      deck,
+
+      // extra fields
+      collocations, irregular,
+      // FIX: accept alts as array (from editor) or as a semicolon-separated string (from imports)
+      alts: Array.isArray(alts) ? alts : (alts||"").split(";").map(s=>s.trim()).filter(Boolean),
+
+      createdAt: t,
+
+      // SRS core
+      srs: {
+        reps: 0,
+        intervalDays: 0,
+        ease: 2.5,
+        dueAt: t,
+        lastAt: 0
+      },
+
+      // Leech / quality signals
+      leech: {
+        wrong: 0,      // wrong answers count
+        lapses: 0,     // when interval reset or hard
+        seen: 0,       // attempts
+        isLeech: false
+      }
+    };
+  }
+
+  function defaultData(){
+    return {
+      version: 1,
+      settings: {
+        theme: "dark",
+        tts: "off",
+        mcqN: 6,
+        typo: "balanced",   // strict | balanced | lenient
+        dailyNew: 10,
+        dailyReview: 20
+      },
+      stats: {
+        createdAt: now(),
+        streak: 0,
+        lastStudyDay: 0,
+        totalAttempts: 0,
+        totalCorrectChecks: 0
+      },
+      cards: [
+        seedCard({
+          en:"accountable", ru:"ответственный; подотчётный",
+          ex:"I’m accountable for the final result.",
+          exRu:"Я отвечаю за конечный результат.",
+          tags:["IELTS","work"],
+          collocations:"accountable for; hold accountable; be accountable",
+          alts:"answerable; responsible"
+        }),
+        seedCard({
+          en:"breach", ru:"нарушение; пролом; утечка",
+          ex:"A data breach can expose private information.",
+          exRu:"Утечка данных может раскрыть личную информацию.",
+          tags:["security","IT"],
+          collocations:"data breach; breach of contract; breach security"
+        }),
+        seedCard({
+          en:"reconnaissance", ru:"разведка; рекогносцировка",
+          ex:"Reconnaissance often precedes an attack.",
+          exRu:"Разведка часто предшествует атаке.",
+          tags:["security","IT"],
+          alts:"recon"
+        })
+      ]
+    };
+  }
+
+  function load(){
+    const raw = localStorage.getItem(KEY);
+    let data=null;
+    try{ data = raw ? JSON.parse(raw) : null; }catch{ data=null; }
+    if(!data || !data.version) data = defaultData();
+
+    data.settings ||= {};
+    data.settings.theme ||= "dark";
+    data.settings.tts ||= "off";
+    data.settings.mcqN ||= 6;
+    data.settings.typo ||= "balanced";
+    data.settings.dailyNew ??= 10;
+    data.settings.dailyReview ??= 20;
+
+    data.stats ||= { createdAt: now(), streak: 0, lastStudyDay: 0, totalAttempts:0, totalCorrectChecks:0 };
+    data.cards ||= [];
+
+    // migrations for old cards (if user imports old JSON)
+    for(const c of data.cards){
+      c.tags ||= [];
+      c.deck ||= "General";
+      c.ex ||= "";
+      c.exRu ||= "";
+      c.note ||= "";
+      c.collocations ||= "";
+      c.irregular ||= "";
+      c.alts ||= [];
+      c.srs ||= { reps:0, intervalDays:0, ease:2.5, dueAt: now(), lastAt:0 };
+      c.leech ||= { wrong:0, lapses:0, seen:0, isLeech:false };
+    }
+
+    state.data = data;
+    applyTheme(data.settings.theme);
+    persist();
+  }
+
+  function persist(){ localStorage.setItem(KEY, JSON.stringify(state.data)); }
+
+  // ---------------------------
+  // Day plan state
+  // ---------------------------
+  function loadDay(){
+    const raw = localStorage.getItem(DAY_KEY);
+    let obj=null;
+    try{ obj = raw ? JSON.parse(raw) : null; }catch{ obj=null; }
+    const ds = dayStart();
+    if(!obj || obj.dayStart !== ds){
+      obj = { dayStart: ds, newDone: 0, revDone: 0, totalDone: 0 };
+      localStorage.setItem(DAY_KEY, JSON.stringify(obj));
+    }
+    return obj;
+  }
+  function bumpDay(kind){
+    const obj = loadDay();
+    obj.totalDone += 1;
+    if(kind === "new") obj.newDone += 1;
+    else obj.revDone += 1;
+    localStorage.setItem(DAY_KEY, JSON.stringify(obj));
+    renderHeader();
+  }
+
+  function updateStreak(){
+    const st = state.data.stats;
+    const ds = dayStart();
+    const last = st.lastStudyDay || 0;
+    if(last === ds) return;
+    const y = ds - 86400000;
+    st.streak = (last === y) ? (st.streak || 0) + 1 : 1;
+    st.lastStudyDay = ds;
+    persist();
+  }
+
+  // ---------------------------
+  // Theme
+  // ---------------------------
+  function applyTheme(theme){
+    ui("#app").setAttribute("data-theme", theme === "light" ? "light" : "dark");
+    state.data.settings.theme = (theme === "light") ? "light" : "dark";
+    persist();
+  }
+
+  // ---------------------------
+  // SRS schedule (SM-2-ish) + Leech integration
+  // ---------------------------
+  function isDue(card){ return (card.srs?.dueAt || 0) <= now(); }
+  function isNew(card){ return (card.srs?.reps || 0) === 0; }
+
+  function schedule(card, grade){
+    const s = card.srs;
+    const l = card.leech;
+
+    s.ease = s.ease || 2.5;
+    s.reps = s.reps || 0;
+    s.intervalDays = s.intervalDays || 0;
+
+    // Ease adjust
+    const delta = grade === 2 ? +0.08 : grade === 1 ? 0 : -0.20;
+    s.ease = clamp(s.ease + delta, 1.3, 2.8);
+
+    // Interval rules
+    if(grade === 0){
+      l.lapses += 1;
+      s.intervalDays = Math.max(1, Math.floor(s.intervalDays * 0.5) || 1);
+    } else {
+      s.reps += 1;
+      if(s.reps === 1) s.intervalDays = 1;
+      else if(s.reps === 2) s.intervalDays = 3;
+      else s.intervalDays = Math.round(s.intervalDays * s.ease);
+    }
+
+    // Leech penalty: if flagged leech => cap interval growth and make earlier due
+    if(l.isLeech){
+      s.intervalDays = Math.min(s.intervalDays, 7); // leech stays "hot"
+    }
+
+    const t = now();
+    s.lastAt = t;
+    s.dueAt = t + s.intervalDays * 86400000;
+  }
+
+  function resetSRS(card){
+    card.srs = { reps:0, intervalDays:0, ease:2.5, dueAt: now(), lastAt:0 };
+    card.leech ||= { wrong:0, lapses:0, seen:0, isLeech:false };
+    persist();
+  }
+
+  // ---------------------------
+  // Leech detection (fails/ratio based)
+  // Criteria:
+  // - wrong >= 6 OR lapses >= 4 OR wrong/seen >= 0.35 after 8+ attempts
+  // ---------------------------
+  function updateLeechFlag(card){
+    const l = card.leech;
+    const seen = l.seen || 0;
+    const wrong = l.wrong || 0;
+    const lapses = l.lapses || 0;
+    const ratio = (seen >= 8) ? (wrong / Math.max(1, seen)) : 0;
+
+    l.isLeech = (wrong >= 6) || (lapses >= 4) || (ratio >= 0.35);
+  }
+
+  // ---------------------------
+  // Filters / deck / tags
+  // ---------------------------
+  function normalizeTag(s){ return (s||"").trim().toLowerCase(); }
+
+  function tagsMatch(card, tagFilter){
+    const raw = (tagFilter||"").trim();
+    if(!raw) return true;
+    const wanted = raw.split(",").map(normalizeTag).filter(Boolean);
+    if(!wanted.length) return true;
+    const have = (card.tags||[]).map(normalizeTag);
+    return wanted.every(t => have.includes(t));
+  }
+
+  function deckMatches(card, deck){
+    if(!deck || deck === "__all__") return true;
+    return (card.deck || "General") === deck;
+  }
+
+  function cardMatches(card, q){
+    q = (q||"").trim().toLowerCase();
+    if(!q) return true;
+    const hay = [
+      card.en, card.ru, card.ex, card.exRu, card.note, card.deck,
+      card.collocations, card.irregular,
+      ...(card.alts||[]), ...(card.tags||[])
+    ].join(" ").toLowerCase();
+    return hay.includes(q);
+  }
+
+  // ---------------------------
+  // Strict checking: normalization + Levenshtein + variants/synonyms
+  // - target set includes main field + alts + RU split variants (;/,)
+  // - thresholds depend on settings.typo
+  // ---------------------------
+  function normText(s, lang){
+    s = (s||"").toLowerCase().trim();
+    // remove punctuation but keep apostrophes/hyphens
+    s = s.replace(/[^\p{L}\p{N}\s'\-]/gu, " ");
+    s = s.replace(/\s+/g, " ").trim();
+
+    // very light normalization
+    if(lang === "en"){
+      // collapse articles in front
+      s = s.replace(/^(a|an|the)\s+/g, "");
+    }
+    return s;
+  }
+
+  function levenshtein(a,b){
+    a = a||""; b=b||"";
+    const n=a.length, m=b.length;
+    if(n===0) return m;
+    if(m===0) return n;
+    const dp = new Array(m+1);
+    for(let j=0;j<=m;j++) dp[j]=j;
+    for(let i=1;i<=n;i++){
+      let prev=dp[0];
+      dp[0]=i;
+      for(let j=1;j<=m;j++){
+        const tmp=dp[j];
+        const cost = a[i-1]===b[j-1] ? 0 : 1;
+        dp[j]=Math.min(
+          dp[j]+1,
+          dp[j-1]+1,
+          prev+cost
+        );
+        prev=tmp;
+      }
+    }
+    return dp[m];
+  }
+
+  function typoThreshold(len){
+    const mode = state.data.settings.typo;
+    // dynamic threshold: short strings stricter
+    if(mode === "strict"){
+      if(len <= 5) return 0;
+      if(len <= 9) return 1;
+      return 1;
+    }
+    if(mode === "lenient"){
+      if(len <= 5) return 1;
+      if(len <= 9) return 2;
+      return Math.max(2, Math.floor(len * 0.18));
+    }
+    // balanced
+    if(len <= 5) return 0;
+    if(len <= 9) return 1;
+    return Math.max(1, Math.floor(len * 0.12));
+  }
+
+  function buildTargets(card, lang, primary){
+    const out = [];
+    if(primary) out.push(primary);
+
+    // variants / synonyms
+    for(const a of (card.alts||[])) out.push(a);
+
+    // RU: split by ; or ,
+    if(lang === "ru"){
+      const more = (card.ru||"").split(/[;,]/).map(s=>s.trim()).filter(Boolean);
+      out.push(...more);
+    } else if(lang === "en"){
+      // EN: allow answers split by ; in "en" as well (optional usage)
+      const more = (card.en||"").split(/[;]/).map(s=>s.trim()).filter(Boolean);
+      out.push(...more);
+    }
+
+    return unique(out.map(s=>s.trim()).filter(Boolean));
+  }
+
+  function strictCheck(input, targets, lang){
+    const inN = normText(input, lang);
+    if(!inN) return { ok:false, best:null, dist:null };
+
+    let best = null;
+    let bestDist = Infinity;
+
+    for(const t of targets){
+      const tN = normText(t, lang);
+      if(!tN) continue;
+      if(inN === tN) return { ok:true, best:t, dist:0 };
+      const d = levenshtein(inN, tN);
+      if(d < bestDist){ bestDist=d; best=t; }
+    }
+
+    const th = typoThreshold(inN.length);
+    return { ok: bestDist <= th, best, dist: bestDist };
+  }
+
+  // ---------------------------
+  // Queue building incl. Daily plan
+  // Daily plan: take up to dailyReview due cards + dailyNew new cards
+  // Leech priority: leeches bubble up inside due
+  // ---------------------------
+  function buildQueue(){
+    const deck = ui("#deckSelect").value;
+    const session = ui("#sessionSelect").value;
+    const tagFilter = ui("#tagFilter").value;
+    const cards = state.data.cards.slice()
+      .filter(c => deckMatches(c, deck))
+      .filter(c => tagsMatch(c, tagFilter));
+
+    const due = cards.filter(isDue);
+    const fresh = cards.filter(isNew);
+    const rest = cards.filter(c => !isDue(c) && !isNew(c));
+
+    // sort due: leech first, then earlier due
+    due.sort((a,b) => (b.leech?.isLeech?1:0) - (a.leech?.isLeech?1:0) || (a.srs?.dueAt||0) - (b.srs?.dueAt||0));
+
+    let q = [];
+    if(session === "daily"){
+      const day = loadDay();
+      const needNew = Math.max(0, state.data.settings.dailyNew - day.newDone);
+      const needRev = Math.max(0, state.data.settings.dailyReview - day.revDone);
+
+      const pickRev = due.slice(0, needRev);
+      const pickNew = shuffle(fresh).slice(0, needNew);
+
+      // optional: if still empty, fill from rest a bit (keeps session alive)
+      q = [...pickRev, ...pickNew];
+      if(q.length < 6){
+        q.push(...shuffle(rest).slice(0, 12 - q.length));
+      }
+    }
+    else if(session === "due") q = due;
+    else if(session === "new") q = shuffle(fresh);
+    else if(session === "all") q = [...due, ...shuffle(fresh), ...shuffle(rest)];
+    else { // mixed
+      q = [...due, ...shuffle(fresh).slice(0, 12), ...shuffle(rest).slice(0, 18)];
+    }
+
+    // random order (always)
+    q = shuffle(q.filter(Boolean));
+    state.queue = q;
+    renderBadges();
+    renderKPIs();
+  }
+
+  function popNext(){
+    if(!state.queue.length) return null;
+    return state.queue.shift();
+  }
+
+  // ---------------------------
+  // TTS
+  // ---------------------------
+  function speak(text){
+    try{
+      if(!("speechSynthesis" in window)) return toast("Озвучка не поддерживается");
+      const u = new SpeechSynthesisUtterance(text);
+      u.lang = "en-US";
+      speechSynthesis.cancel();
+      speechSynthesis.speak(u);
+    }catch{
+      toast("Не удалось озвучить");
+    }
+  }
+
+  // ---------------------------
+  // Practice rendering
+  // ---------------------------
+  function fmtDue(card){
+    const due = card.srs?.dueAt || 0;
+    if(due <= now()) return "due now";
+    const d = Math.ceil((due - now()) / 86400000);
+    return "in " + d + "d";
+  }
+
+  function sampleDistractors(card, field, n){
+    const deck = ui("#deckSelect").value;
+    const tagFilter = ui("#tagFilter").value;
+
+    const pool = state.data.cards
+      .filter(c => c.id !== card.id)
+      .filter(c => deckMatches(c, deck))
+      .filter(c => tagsMatch(c, tagFilter));
+
+    let values = pool.map(c => field==="en" ? (c.en||"") : (c.ru||""))
+      .map(s => (s||"").trim()).filter(Boolean);
+
+    if(values.length < n){
+      values = state.data.cards.filter(c=>c.id!==card.id)
+        .map(c => field==="en" ? (c.en||"") : (c.ru||""))
+        .map(s => (s||"").trim()).filter(Boolean);
+    }
+
+    return shuffle(unique(values)).slice(0, n);
+  }
+
+  function buildReveal(card){
+    const parts = [];
+    if(card.ru) parts.push("RU: " + card.ru);
+    if(card.collocations) parts.push("Collocations: " + card.collocations);
+    if(card.irregular) parts.push("Irregular: " + card.irregular);
+    if((card.alts||[]).length) parts.push("Variants: " + card.alts.join("; "));
+    if(card.ex) parts.push("Example: " + card.ex);
+    if(card.exRu) parts.push("Example (RU): " + card.exRu);
+    if(card.note) parts.push("Notes: " + card.note);
+    return parts.join("\n");
+  }
+
+  function buildQuestion(card, mode){
+    const mcqN = parseInt(state.data.settings.mcqN || 6, 10);
+
+    if(mode === "type_en"){
+      const targets = buildTargets(card, "en", card.en);
+      return {
+        type:"input",
+        question: card.ru || "—",
+        placeholder:"введи English…",
+        correctMain: card.en || "",
+        tts: card.en || "",
+        check: (val) => strictCheck(val, targets, "en"),
+        targets,
+        hintTarget: card.en || ""
+      };
+    }
+
+    if(mode === "type_ru"){
+      const targets = buildTargets(card, "ru", card.ru);
+      return {
+        type:"input",
+        question: card.en || "—",
+        placeholder:"введи перевод (RU)…",
+        correctMain: card.ru || "",
+        tts: card.en || "",
+        check: (val) => strictCheck(val, targets, "ru"),
+        targets,
+        hintTarget: (((card.ru||"").split(/[;,]/)[0]) || "").trim()
+      };
+    }
+
+    if(mode === "mcq_en"){
+      const correct = (card.en||"").trim();
+      const distractors = sampleDistractors(card, "en", mcqN-1);
+      const all = shuffle([{label: correct, correct:true}, ...distractors.map(x=>({label:x, correct:false}))]);
+      return { type:"mcq", question: card.ru || "—", tts: card.en || "", choices: all };
+    }
+
+    if(mode === "mcq_ru"){
+      const correct = (card.ru||"").trim();
+      const distractors = sampleDistractors(card, "ru", mcqN-1);
+      const all = shuffle([{label: correct, correct:true}, ...distractors.map(x=>({label:x, correct:false}))]);
+      return { type:"mcq", question: card.en || "—", tts: card.en || "", choices: all };
+    }
+
+    return { type:"flip", question: card.en || "—", tts: card.en || "" };
+  }
+
+  function setPrompt(card){
+    state.current = card;
+    ui("#revealBox").classList.remove("show");
+    ui("#revealBox").textContent = "";
+    ui("#answerArea").innerHTML = "";
+
+    if(!card){
+      ui("#qText").textContent = "Очередь пуста. Добавь карточки или переключи сессию/фильтры.";
+      ui("#qMeta").innerHTML = "";
+      ui("#sessionNote").textContent = "Если включён Daily plan: увеличь лимиты или добавь новые карточки.";
+      return;
+    }
+
+    const mode = ui("#modeSelect").value;
+    const q = buildQuestion(card, mode);
+
+    ui("#qText").textContent = q.question;
+
+    // meta badges
+    const badges = [];
+    badges.push(`<span class="badge mono">SRS: ${fmtDue(card)}</span>`);
+    if(isNew(card)) badges.push(`<span class="badge new">NEW</span>`);
+    if(card.leech?.isLeech) badges.push(`<span class="badge leech">LEECH</span>`);
+    if(card.deck) badges.push(`<span class="badge">Deck: ${escapeHtml(card.deck)}</span>`);
+    if((card.tags||[]).length) badges.push(`<span class="badge">Tags: ${escapeHtml(card.tags.join(", "))}</span>`);
+    ui("#qMeta").innerHTML = badges.join("");
+
+    ui("#revealBox").textContent = buildReveal(card) || "—";
+
+    // Answer area
+    if(q.type === "input"){
+      const wrap = document.createElement("div");
+      wrap.className = "col";
+
+      const inp = document.createElement("input");
+      inp.className = "input";
+      inp.id = "ansInput";
+      inp.placeholder = q.placeholder || "введи ответ…";
+      // prevent browser from suggesting / remembering previous answers
+      inp.value = "";
+      inp.autocomplete = "off";
+      inp.autocapitalize = "off";
+      inp.autocorrect = "off";
+      inp.spellcheck = false;
+      inp.inputMode = "text";
+      inp.name = "ans_" + Date.now();
+
+      const row = document.createElement("div");
+      row.className = "row";
+
+      const checkBtn = document.createElement("button");
+      checkBtn.className = "btn primary";
+      checkBtn.textContent = "Проверить";
+
+      const showBtn = document.createElement("button");
+      showBtn.className = "btn";
+      showBtn.textContent = "Показать";
+
+      // --- HINT BUTTON LOGIC ---
+      const hintBtn = document.createElement("button");
+      hintBtn.className = "btn";
+      hintBtn.textContent = "Подсказка";
+
+      const doHint = () => {
+        const target = (q.hintTarget || q.correctMain || "").toString();
+        if(!target){ toast("Нет подсказки для этой карточки"); return; }
+
+        const cur = (inp.value || "").toString();
+        const curN = cur.toLowerCase();
+        const tgtN = target.toLowerCase();
+
+        // If empty => show first character
+        if(!curN){
+          inp.value = target.slice(0, 1);
+          inp.focus({preventScroll:true});
+          inp.setSelectionRange(inp.value.length, inp.value.length);
+          return;
+        }
+
+        // Only advance if user typed a correct prefix; never delete user input
+        if(tgtN.startsWith(curN)){
+          if(cur.length < target.length){
+            inp.value = target.slice(0, cur.length + 1);
+          } else {
+            toast("Подсказка: слово уже полностью введено");
+          }
+          inp.focus({preventScroll:true});
+          inp.setSelectionRange(inp.value.length, inp.value.length);
+        } else {
+          toast("Подсказка работает по префиксу: начни с первой буквы");
+          inp.focus({preventScroll:true});
+          inp.setSelectionRange(inp.value.length, inp.value.length);
+        }
+      };
+
+      hintBtn.onclick = doHint;
+      // --- END HINT BUTTON LOGIC ---
+
+      const res = document.createElement("div");
+      res.className = "hint";
+      res.id = "resHint";
+
+      // --- LOCK BEHAVIOR ---
+      let locked = false;
+      const lockInput = () => {
+        locked = true;
+        inp.readOnly = true;
+        inp.dataset.locked = "1";
+        // move focus away so Space triggers app shortcut instead of inserting a space
+        try{ ui("#startBtn").focus({preventScroll:true}); }catch{}
+      };
+      // --- END LOCK BEHAVIOR ---
+
+      const doCheck = () => {
+        const val = (inp.value||"").trim();
+        const result = q.check(val);
+
+        // attempt stats + leech signals
+        card.leech.seen = (card.leech.seen || 0) + 1;
+        state.data.stats.totalAttempts += 1;
+
+        ui("#revealBox").classList.add("show");
+
+        if(result.ok){
+          state.data.stats.totalCorrectChecks += 1;
+          res.innerHTML = `<span style="color:var(--good);font-weight:900">Верно.</span> ${
+            result.dist ? `<span class="mono"> (typo dist=${result.dist})</span>` : ""
+          }`;
+          toast("Верно");
+        } else {
+          card.leech.wrong = (card.leech.wrong || 0) + 1;
+          res.innerHTML = `<span style="color:var(--bad);font-weight:900">Ошибка.</span>
+            Правильные варианты: <span class="mono">${escapeHtml(q.targets.join(" | "))}</span>`;
+          toast("Ошибка");
+        }
+
+        updateLeechFlag(card);
+        persist();
+        renderKPIs();
+        lockInput();
+      };
+
+      checkBtn.onclick = () => { if(!locked) doCheck(); };
+      showBtn.onclick = () => {
+        ui("#revealBox").classList.add("show");
+        res.innerHTML = `Варианты: <span class="mono">${escapeHtml(q.targets.join(" | "))}</span>`;
+        if(!locked){
+          inp.focus({preventScroll:true});
+          inp.setSelectionRange(inp.value.length, inp.value.length);
+        } else {
+          try{ ui("#startBtn").focus({preventScroll:true}); }catch{}
+        }
+      };
+
+      row.appendChild(checkBtn);
+      row.appendChild(showBtn);
+      row.appendChild(hintBtn);
+
+      wrap.appendChild(inp);
+      wrap.appendChild(row);
+      wrap.appendChild(res);
+      ui("#answerArea").appendChild(wrap);
+
+      inp.addEventListener("keydown", (e)=>{
+        if(e.key === "Enter"){
+          e.preventDefault();
+          e.stopPropagation();
+          if(!locked){
+            doCheck();
+          } else {
+            nextCard();
+          }
+        }
+      });
+      inp.focus({preventScroll:true});
+    }
+    else if(q.type === "mcq"){
+      const grid = document.createElement("div");
+      grid.className = "choiceGrid";
+
+      q.choices.forEach(ch => {
+        const b = document.createElement("button");
+        b.className = "choice";
+        b.textContent = ch.label;
+
+        b.onclick = () => {
+          [...grid.querySelectorAll(".choice")].forEach(x=>x.disabled=true);
+          ui("#revealBox").classList.add("show");
+
+          // leech attempt
+          card.leech.seen = (card.leech.seen || 0) + 1;
+          state.data.stats.totalAttempts += 1;
+
+          if(ch.correct){
+            b.classList.add("correct");
+            state.data.stats.totalCorrectChecks += 1;
+            toast("Верно");
+          } else {
+            b.classList.add("wrong");
+            card.leech.wrong = (card.leech.wrong || 0) + 1;
+            toast("Ошибка");
+          }
+
+          updateLeechFlag(card);
+          persist();
+          renderKPIs();
+        };
+
+        grid.appendChild(b);
+      });
+      ui("#answerArea").appendChild(grid);
+    }
+    else {
+      const box = document.createElement("div");
+      box.className = "hint";
+      box.textContent = "Нажми “Ответ”, затем оцени сложность (Hard/Ok/Easy).";
+      ui("#answerArea").appendChild(box);
+    }
+
+    // auto TTS
+    if(state.data.settings.tts === "on" && q.tts) speak(q.tts);
+
+    renderBadges();
+    ui("#sessionNote").textContent =
+      "Leech: карточки с частыми ошибками отмечаются и получают более короткие интервалы (меньше забывания, больше прогресса).";
+  }
+
+  function showAnswer(){
+    if(!state.current) return;
+    ui("#revealBox").classList.add("show");
+  }
+
+  function grade(grade){
+    const card = state.current;
+    if(!card) return;
+
+    updateStreak();
+
+    // Determine daily kind: new vs review
+    const kind = isNew(card) ? "new" : "review";
+
+    schedule(card, grade);
+
+    // If hard => keep it in queue sooner (reinforcement)
+    if(grade === 0){
+      state.queue.push(card);
+    }
+
+    bumpDay(kind);
+    persist();
+
+    buildQueue();
+    nextCard();
+  }
+
+  function nextCard(){
+    if(!state.queue.length) buildQueue();
+    setPrompt(popNext());
+  }
+
+  // ---------------------------
+  // Rendering left panel / KPIs / header
+  // ---------------------------
+  function renderHeader(){
+    const day = loadDay();
+    const total = (state.data.settings.dailyNew + state.data.settings.dailyReview);
+
+    ui("#planNew").textContent = state.data.settings.dailyNew;
+    ui("#planRev").textContent = state.data.settings.dailyReview;
+    ui("#planTotal").textContent = total;
+
+    ui("#planNewDone").textContent = day.newDone;
+    ui("#planRevDone").textContent = day.revDone;
+    ui("#planDone").textContent = day.totalDone;
+  }
+
+  function renderBadges(){
+    ui("#queueBadge").textContent = "Очередь: " + (state.queue?.length || 0);
+    const deck = ui("#deckSelect").value;
+    ui("#deckBadge").textContent = "Deck: " + (deck === "__all__" ? "All" : deck);
+  }
+
+  function renderKPIs(){
+    const due = state.data.cards.filter(isDue).length;
+    const fresh = state.data.cards.filter(isNew).length;
+    const leeches = state.data.cards.filter(c => c.leech?.isLeech).length;
+    ui("#dueCount").textContent = due;
+    ui("#newCount").textContent = fresh;
+    ui("#leechCount").textContent = leeches;
+  }
+
+  function renderDecks(){
+    const decks = unique(state.data.cards.map(c => (c.deck || "General").trim()).filter(Boolean)).sort((a,b)=>a.localeCompare(b));
+    const sel = ui("#deckSelect");
+    const prev = sel.value || "__all__";
+    sel.innerHTML = "";
+    const optAll = document.createElement("option");
+    optAll.value = "__all__";
+    optAll.textContent = "Все";
+    sel.appendChild(optAll);
+
+    decks.forEach(d => {
+      const o = document.createElement("option");
+      o.value = d;
+      o.textContent = d;
+      sel.appendChild(o);
+    });
+
+    sel.value = (decks.includes(prev) || prev === "__all__") ? prev : "__all__";
+  }
+
+  function renderLibrary(){
+    const q = ui("#searchInput").value;
+    const sort = ui("#sortSelect").value;
+
+    let items = state.data.cards.slice().filter(c => cardMatches(c, q));
+
+    if(sort === "due"){
+      items.sort((a,b) => (a.srs?.dueAt||0) - (b.srs?.dueAt||0));
+    } else if(sort === "newest"){
+      items.sort((a,b) => (b.createdAt||0) - (a.createdAt||0));
+    } else if(sort === "leech"){
+      items.sort((a,b) => (b.leech?.isLeech?1:0) - (a.leech?.isLeech?1:0) || (a.srs?.dueAt||0) - (b.srs?.dueAt||0));
+    } else {
+      items.sort((a,b) => (a.en||"").localeCompare(b.en||""));
+    }
+
+    const list = ui("#cardList");
+    list.innerHTML = "";
+
+    if(!items.length){
+      const empty = document.createElement("div");
+      empty.className = "hint";
+      empty.textContent = "Ничего не найдено.";
+      list.appendChild(empty);
+      return;
+    }
+
+    items.slice(0, 140).forEach(card => {
+      const el = document.createElement("div");
+      el.className = "item";
+
+      const l = document.createElement("div");
+      l.className = "l";
+
+      const w = document.createElement("p");
+      w.className = "w";
+      w.textContent = card.en;
+
+      const info = [];
+      info.push(card.ru || "");
+      if(card.leech?.isLeech) info.push("LEECH");
+      if(card.deck) info.push("deck: " + card.deck);
+      if((card.tags||[]).length) info.push("tags: " + card.tags.join(", "));
+      info.push(fmtDue(card));
+
+      const tr = document.createElement("p");
+      tr.className = "tr";
+      tr.textContent = info.filter(Boolean).join(" • ");
+
+      l.appendChild(w); l.appendChild(tr);
+
+      const r = document.createElement("div");
+      r.className = "r";
+
+      const bPlay = document.createElement("div");
+      bPlay.className = "mini";
+      bPlay.textContent = "▶";
+      bPlay.onclick = () => {
+        setTab("practice");
+        buildQueue();
+        state.current = card;
+        setPrompt(card);
+      };
+
+      const bEdit = document.createElement("div");
+      bEdit.className = "mini";
+      bEdit.textContent = "Ред.";
+      bEdit.onclick = () => openEditor(card.id);
+
+      const bSrs = document.createElement("div");
+      bSrs.className = "mini";
+      bSrs.textContent = "SRS";
+      bSrs.onclick = () => { resetSRS(card); toast("SRS сброшен"); buildQueue(); renderLibrary(); renderKPIs(); };
+
+      r.appendChild(bPlay);
+      r.appendChild(bEdit);
+      r.appendChild(bSrs);
+
+      el.appendChild(l);
+      el.appendChild(r);
+      list.appendChild(el);
+    });
+  }
+
+  function renderSettings(){
+    ui("#newPerDay").value = state.data.settings.dailyNew;
+    ui("#revPerDay").value = state.data.settings.dailyReview;
+    ui("#typoSelect").value = state.data.settings.typo;
+    ui("#ttsSelect").value = state.data.settings.tts;
+    ui("#mcqSelect").value = String(state.data.settings.mcqN || 6);
+  }
+
+  // ---------------------------
+  // Tabs
+  // ---------------------------
+  function setTab(tab){
+    state.tab = tab;
+    ui("#rightTitle").textContent = tab === "practice" ? "Практика" : tab === "library" ? "Список" : "Настройки";
+    ui("#tabs").querySelectorAll(".tab").forEach(t => t.classList.toggle("active", t.dataset.tab === tab));
+    ui("#leftBody").querySelectorAll("[data-pane]").forEach(p => p.style.display = (p.dataset.pane === tab) ? "" : "none");
+
+    if(tab === "library") renderLibrary();
+    if(tab === "settings") renderSettings();
+
+    if(tab === "practice"){
+      ui("#practicePane").style.display = "";
+      ui("#editorPane").style.display = "none";
+      buildQueue();
+      setPrompt(state.current);
+    }
+  }
+
+  // ---------------------------
+  // Editor
+  // ---------------------------
+  function openEditor(id=null){
+    state.editorId = id;
+    ui("#practicePane").style.display = "none";
+    ui("#editorPane").style.display = "";
+    ui("#deleteBtn").style.display = id ? "" : "none";
+
+    const card = id ? state.data.cards.find(c=>c.id===id) : null;
+
+    ui("#editTitle").textContent = id ? "Редактирование карточки" : "Новая карточка";
+    ui("#enInput").value = card?.en || "";
+    ui("#ruInput").value = card?.ru || "";
+    ui("#exInput").value = card?.ex || "";
+    ui("#exRuInput").value = card?.exRu || "";
+    ui("#tagsInput").value = (card?.tags || []).join(", ");
+    ui("#deckInput").value = card?.deck || "General";
+    ui("#noteInput").value = card?.note || "";
+
+    ui("#colInput").value = card?.collocations || "";
+    ui("#irrInput").value = card?.irregular || "";
+    ui("#altInput").value = (card?.alts || []).join("; ");
+
+    ui("#enInput").focus({preventScroll:true});
+  }
+
+  function closeEditor(){
+    ui("#editorPane").style.display = "none";
+    ui("#practicePane").style.display = "";
+    state.editorId = null;
+    renderDecks();
+    renderHeader();
+    renderKPIs();
+    buildQueue();
+    setPrompt(state.current);
+  }
+
+  function saveEditor(startAfter=false){
+    const en = ui("#enInput").value.trim();
+    const ru = ui("#ruInput").value.trim();
+    if(!en){ toast("Заполни English"); return; }
+
+    const payload = {
+      en, ru,
+      ex: ui("#exInput").value.trim(),
+      exRu: ui("#exRuInput").value.trim(),
+      tags: ui("#tagsInput").value.split(",").map(s=>s.trim()).filter(Boolean),
+      deck: ui("#deckInput").value.trim() || "General",
+      note: ui("#noteInput").value.trim(),
+      collocations: ui("#colInput").value.trim(),
+      irregular: ui("#irrInput").value.trim(),
+      alts: ui("#altInput").value.trim().split(";").map(s=>s.trim()).filter(Boolean)
+    };
+
+    if(state.editorId){
+      const card = state.data.cards.find(c=>c.id===state.editorId);
+      if(!card) return;
+      Object.assign(card, payload);
+      toast("Сохранено");
+    } else {
+      state.data.cards.unshift(seedCard(payload));
+      toast("Добавлено");
+    }
+
+    persist();
+    renderDecks();
+    renderKPIs();
+    renderHeader();
+
+    if(startAfter){
+      closeEditor();
+      state.current = null;
+      buildQueue();
+      nextCard();
+    }
+  }
+
+  function deleteEditor(){
+    if(!state.editorId) return;
+    const idx = state.data.cards.findIndex(c=>c.id===state.editorId);
+    if(idx >= 0){
+      state.data.cards.splice(idx,1);
+      persist();
+      toast("Удалено");
+    }
+    closeEditor();
+    if(state.tab === "library") renderLibrary();
+  }
+
+  // ---------------------------
+  // Import / Export
+  // ---------------------------
+  function exportData(){
+    const blob = new Blob([JSON.stringify(state.data, null, 2)], {type:"application/json"});
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    const d = new Date();
+    const ts = `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
+    a.download = `lexicore_pro_${ts}.json`;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    URL.revokeObjectURL(url);
+    toast("Экспорт готов");
+  }
+
+  function importDataFromFile(file){
+    const r = new FileReader();
+    r.onload = () => {
+      try{
+        const obj = JSON.parse(r.result);
+        if(!obj || !obj.version || !Array.isArray(obj.cards)) throw new Error("bad");
+        state.data = obj;
+
+        // normalize/migrate
+        state.data.settings ||= {};
+        state.data.settings.theme ||= "dark";
+        state.data.settings.tts ||= "off";
+        state.data.settings.mcqN ||= 6;
+        state.data.settings.typo ||= "balanced";
+        state.data.settings.dailyNew ??= 10;
+        state.data.settings.dailyReview ??= 20;
+        state.data.stats ||= { createdAt: now(), streak:0, lastStudyDay:0, totalAttempts:0, totalCorrectChecks:0 };
+        for(const c of state.data.cards){
+          c.tags ||= [];
+          c.deck ||= "General";
+          c.ex ||= "";
+          c.exRu ||= "";
+          c.note ||= "";
+          c.collocations ||= "";
+          c.irregular ||= "";
+          c.alts ||= [];
+          c.srs ||= { reps:0, intervalDays:0, ease:2.5, dueAt: now(), lastAt:0 };
+          c.leech ||= { wrong:0, lapses:0, seen:0, isLeech:false };
+          updateLeechFlag(c);
+        }
+
+        persist();
+        applyTheme(state.data.settings.theme);
+        toast("Импортировано");
+        renderAll();
+      }catch{
+        toast("Неверный JSON");
+      }
+    };
+    r.readAsText(file);
+  }
+
+  // ---------------------------
+  // Wiring
+  // ---------------------------
+  function renderAll(){
+    renderDecks();
+    renderHeader();
+    renderKPIs();
+    buildQueue();
+    renderBadges();
+    setPrompt(state.current);
+    if(state.tab === "library") renderLibrary();
+    if(state.tab === "settings") renderSettings();
+  }
+
+  function wire(){
+    ui("#tabs").addEventListener("click",(e)=>{
+      const t=e.target.closest(".tab");
+      if(!t) return;
+      setTab(t.dataset.tab);
+    });
+
+    ui("#themeBtn").onclick = () => {
+      const t = state.data.settings.theme === "dark" ? "light" : "dark";
+      applyTheme(t);
+      toast(t === "dark" ? "Тёмная тема" : "Светлая тема");
+    };
+
+    ui("#addBtn").onclick = () => openEditor(null);
+    ui("#closeEditor").onclick = closeEditor;
+    ui("#saveBtn").onclick = () => saveEditor(false);
+    ui("#saveStartBtn").onclick = () => saveEditor(true);
+    ui("#deleteBtn").onclick = deleteEditor;
+
+    ui("#startBtn").onclick = () => { buildQueue(); nextCard(); };
+    ui("#shuffleBtn").onclick = () => { state.queue = shuffle(state.queue); toast("Очередь перемешана"); renderBadges(); };
+
+    ui("#deckSelect").onchange = () => { buildQueue(); setPrompt(state.current); renderBadges(); };
+    ui("#modeSelect").onchange = () => setPrompt(state.current);
+    ui("#sessionSelect").onchange = () => { buildQueue(); setPrompt(state.current); };
+    ui("#tagFilter").addEventListener("input", () => { buildQueue(); setPrompt(state.current); });
+
+    ui("#showBtn").onclick = showAnswer;
+    ui("#speakBtn").onclick = () => { if(state.current?.en) speak(state.current.en); };
+
+    ui("#gradeBad").onclick = () => grade(0);
+    ui("#gradeMid").onclick = () => grade(1);
+    ui("#gradeGood").onclick = () => grade(2);
+
+    ui("#searchInput").addEventListener("input", renderLibrary);
+    ui("#sortSelect").onchange = renderLibrary;
+
+    ui("#newPerDay").addEventListener("change", () => {
+      state.data.settings.dailyNew = clamp(parseInt(ui("#newPerDay").value||"10",10), 0, 200);
+      persist(); renderHeader(); toast("Daily new updated");
+      buildQueue(); setPrompt(state.current);
+    });
+
+    ui("#revPerDay").addEventListener("change", () => {
+      state.data.settings.dailyReview = clamp(parseInt(ui("#revPerDay").value||"20",10), 0, 400);
+      persist(); renderHeader(); toast("Daily review updated");
+      buildQueue(); setPrompt(state.current);
+    });
+
+    ui("#typoSelect").onchange = () => {
+      state.data.settings.typo = ui("#typoSelect").value;
+      persist();
+      toast("Typo mode: " + state.data.settings.typo);
+    };
+
+    ui("#ttsSelect").onchange = () => {
+      state.data.settings.tts = ui("#ttsSelect").value;
+      persist();
+      toast("TTS: " + (state.data.settings.tts==="on" ? "on" : "off"));
+    };
+
+    ui("#mcqSelect").onchange = () => {
+      state.data.settings.mcqN = parseInt(ui("#mcqSelect").value,10);
+      persist();
+      toast("MCQ: " + state.data.settings.mcqN);
+      setPrompt(state.current);
+    };
+
+    ui("#wipeBtn").onclick = () => {
+      const ok = confirm("Сбросить все данные LexiCore Pro? Это необратимо.");
+      if(!ok) return;
+      localStorage.removeItem(KEY);
+      localStorage.removeItem(DAY_KEY);
+      load();
+      state.queue=[]; state.current=null; state.tab="practice";
+      toast("Сброшено");
+      renderAll();
+      setTab("practice");
+    };
+
+    ui("#exportBtn").onclick = exportData;
+    ui("#importBtn").onclick = () => ui("#fileInput").click();
+    ui("#fileInput").addEventListener("change",(e)=>{
+      const f = e.target.files?.[0];
+      if(!f) return;
+      importDataFromFile(f);
+      e.target.value="";
+    });
+
+    // Keyboard shortcuts
+    document.addEventListener("keydown",(e)=>{
+      const t = e.target;
+      const isField = t && ["INPUT","TEXTAREA","SELECT"].includes(t.tagName);
+      const isLockedAns = t && t.tagName === "INPUT" && t.id === "ansInput" && (t.readOnly || t.dataset.locked === "1");
+      if(isField && !isLockedAns) return;
+
+      if(e.key === " "){
+        e.preventDefault();
+        nextCard();
+      }
+      if(e.key === "Enter"){
+        if(isLockedAns) return;
+        e.preventDefault();
+        nextCard();
+      }
+      if(e.key === "1") grade(0);
+      if(e.key === "2") grade(1);
+      if(e.key === "3") grade(2);
+      if(e.key.toLowerCase() === "a") showAnswer();
+    });
+  }
+
+  // ---------------------------
+  // Init
+  // ---------------------------
+  load();
+  wire();
+  renderAll();
+  setTab("practice");
+})();
+</script>
+</body>
+</html>
