@@ -1,0 +1,5294 @@
+{
+  "version": 1,
+  "settings": {
+    "theme": "dark",
+    "tts": "off",
+    "mcqN": 6,
+    "typo": "balanced",
+    "dailyNew": 10,
+    "dailyReview": 20
+  },
+  "stats": {
+    "createdAt": 1773007092134,
+    "streak": 1,
+    "lastStudyDay": 1773442800000,
+    "totalAttempts": 85,
+    "totalCorrectChecks": 62
+  },
+  "cards": [
+    {
+      "id": "c_likewise_8e94af0b69df",
+      "en": "likewise",
+      "ru": "аналогично; так же",
+      "ex": "Likewise, the second method gives the same result.",
+      "exRu": "Аналогично, второй метод даёт тот же результат.",
+      "note": "",
+      "tags": [
+        "adv",
+        "academic",
+        "general"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 1,
+        "intervalDays": 1,
+        "ease": 2.58,
+        "dueAt": 1773590693458,
+        "lastAt": 1773504293458
+      },
+      "leech": {
+        "wrong": 1,
+        "lapses": 0,
+        "seen": 4,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_chain_220aad1b86b1",
+      "en": "chain",
+      "ru": "цепь; последовательность",
+      "ex": "A chain of events led to the final decision.",
+      "exRu": "Цепочка событий привела к окончательному решению.",
+      "note": "",
+      "tags": [
+        "noun",
+        "academic",
+        "general"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 1,
+        "intervalDays": 1,
+        "ease": 2.58,
+        "dueAt": 1773590914809,
+        "lastAt": 1773504514809
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 3,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_optimal_c957e9ec346a",
+      "en": "optimal",
+      "ru": "оптимальный",
+      "ex": "We need an optimal solution to this problem.",
+      "exRu": "Нам нужно оптимальное решение этой задачи.",
+      "note": "",
+      "tags": [
+        "adj",
+        "academic",
+        "technical"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 1,
+        "intervalDays": 1,
+        "ease": 2.58,
+        "dueAt": 1773168211233,
+        "lastAt": 1773081811233
+      },
+      "leech": {
+        "wrong": 1,
+        "lapses": 0,
+        "seen": 1,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_robust_7c453f8c92bb",
+      "en": "robust",
+      "ru": "надёжный; устойчивый",
+      "ex": "The system is robust enough for real-world use.",
+      "exRu": "Система достаточно надёжна для реального использования.",
+      "note": "",
+      "tags": [
+        "adj",
+        "academic",
+        "technical",
+        "IELTS"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 2,
+        "lapses": 0,
+        "seen": 5,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_sputtering_0c1fc369423f",
+      "en": "sputtering",
+      "ru": "напыление",
+      "ex": "Sputtering is used to deposit thin films on a surface.",
+      "exRu": "Напыление используется для нанесения тонких плёнок на поверхность.",
+      "note": "",
+      "tags": [
+        "noun",
+        "physics",
+        "technical"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 1,
+        "lapses": 0,
+        "seen": 2,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_oscillation_54a7f7afb54d",
+      "en": "oscillation",
+      "ru": "колебание",
+      "ex": "The graph shows the oscillation of the signal.",
+      "exRu": "График показывает колебание сигнала.",
+      "note": "",
+      "tags": [
+        "noun",
+        "physics",
+        "technical"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 3,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_fusion_6e10095aabee",
+      "en": "fusion",
+      "ru": "слияние",
+      "ex": "Nuclear fusion releases a huge amount of energy.",
+      "exRu": "Ядерный синтез высвобождает огромное количество энергии.",
+      "note": "",
+      "tags": [
+        "noun",
+        "physics",
+        "academic"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 1,
+        "lapses": 0,
+        "seen": 3,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_longitudinal_355c3a961732",
+      "en": "longitudinal",
+      "ru": "продольный",
+      "ex": "They measured the longitudinal displacement of the beam.",
+      "exRu": "Они измерили продольное смещение балки.",
+      "note": "",
+      "tags": [
+        "adj",
+        "technical",
+        "physics"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 3,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_inclination_fa172ecb06c3",
+      "en": "inclination",
+      "ru": "наклон; угол наклона",
+      "ex": "The inclination of the roof affects water flow.",
+      "exRu": "Наклон крыши влияет на стекание воды.",
+      "note": "",
+      "tags": [
+        "noun",
+        "technical",
+        "general"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 2,
+        "lapses": 0,
+        "seen": 5,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_orthogonal_system_0dcab79f456a",
+      "en": "orthogonal system",
+      "ru": "ортогональная система",
+      "ex": "Vectors are shown in an orthogonal system.",
+      "exRu": "Векторы показаны в ортогональной системе.",
+      "note": "",
+      "tags": [
+        "phrase",
+        "math",
+        "technical"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 2,
+        "lapses": 0,
+        "seen": 3,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_pitch_04e88a5c1226",
+      "en": "pitch",
+      "ru": "уклон; наклон",
+      "ex": "The roof has a steep pitch.",
+      "exRu": "У крыши крутой уклон.",
+      "note": "",
+      "tags": [
+        "noun",
+        "general",
+        "technical"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 2,
+        "lapses": 0,
+        "seen": 3,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_mutual_angle_6dbd3940b08e",
+      "en": "mutual angle",
+      "ru": "угол между двумя объектами",
+      "ex": "Find the mutual angle between the vectors.",
+      "exRu": "Найдите угол между векторами.",
+      "note": "",
+      "tags": [
+        "phrase",
+        "math",
+        "technical"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 2,
+        "lapses": 0,
+        "seen": 2,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_displace_7d5b9e51e5ab",
+      "en": "displace",
+      "ru": "смещать",
+      "ex": "Heat can displace air in the chamber.",
+      "exRu": "Тепло может смещать воздух в камере.",
+      "note": "",
+      "tags": [
+        "verb",
+        "technical",
+        "general"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 1,
+        "intervalDays": 1,
+        "ease": 2.5,
+        "dueAt": 1773170436305,
+        "lastAt": 1773084036305
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 2,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_overlapping_32e1cb52bacd",
+      "en": "overlapping",
+      "ru": "перекрытие; частичное совпадение",
+      "ex": "There is overlapping between the two signals.",
+      "exRu": "Между двумя сигналами есть перекрытие.",
+      "note": "",
+      "tags": [
+        "noun",
+        "technical",
+        "general"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 2,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_impurity_d48038dd7e95",
+      "en": "impurity",
+      "ru": "примесь",
+      "ex": "Even a small impurity can change the result.",
+      "exRu": "Даже небольшая примесь может изменить результат.",
+      "note": "",
+      "tags": [
+        "noun",
+        "chemistry",
+        "technical"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 2,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_deflate_9448c17c3f01",
+      "en": "deflate",
+      "ru": "сдувать; снижать давление",
+      "ex": "Do not deflate the tire too quickly.",
+      "exRu": "Не сдувай шину слишком быстро.",
+      "note": "",
+      "tags": [
+        "verb",
+        "general",
+        "technical"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 2,
+        "lapses": 0,
+        "seen": 3,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_scalable_c58f40b8ba09",
+      "en": "scalable",
+      "ru": "масштабируемый",
+      "ex": "We need a scalable backend for this app.",
+      "exRu": "Нам нужен масштабируемый backend для этого приложения.",
+      "note": "",
+      "tags": [
+        "adj",
+        "IT",
+        "business",
+        "IELTS"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 1,
+        "lapses": 0,
+        "seen": 3,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_steep_8e86dd91ddb9",
+      "en": "steep",
+      "ru": "крутой; резкий",
+      "ex": "The road becomes steep near the top.",
+      "exRu": "Дорога становится крутой ближе к вершине.",
+      "note": "",
+      "tags": [
+        "adj",
+        "general",
+        "trends"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 1,
+        "intervalDays": 1,
+        "ease": 2.58,
+        "dueAt": 1773168249264,
+        "lastAt": 1773081849264
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 2,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_noise_reduction_539e861d88d8",
+      "en": "noise reduction",
+      "ru": "шумоподавление",
+      "ex": "These headphones have active noise reduction.",
+      "exRu": "У этих наушников есть активное шумоподавление.",
+      "note": "",
+      "tags": [
+        "phrase",
+        "technology",
+        "everyday"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 1,
+        "lapses": 0,
+        "seen": 5,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_emit_f2056680f796",
+      "en": "emit",
+      "ru": "излучать; испускать",
+      "ex": "Hot objects emit infrared radiation.",
+      "exRu": "Горячие объекты излучают инфракрасное излучение.",
+      "note": "",
+      "tags": [
+        "verb",
+        "physics",
+        "academic"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 2,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_interference_f01434088d1e",
+      "en": "interference",
+      "ru": "интерференция; вмешательство",
+      "ex": "Wireless interference can affect the signal.",
+      "exRu": "Помехи беспроводной связи могут влиять на сигнал.",
+      "note": "",
+      "tags": [
+        "noun",
+        "physics",
+        "communication"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 1,
+        "intervalDays": 1,
+        "ease": 2.58,
+        "dueAt": 1773590926661,
+        "lastAt": 1773504526661
+      },
+      "leech": {
+        "wrong": 2,
+        "lapses": 0,
+        "seen": 3,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_wig_5b61f57a8c19",
+      "en": "wig",
+      "ru": "парик",
+      "ex": "She wore a wig for the performance.",
+      "exRu": "Она надела парик для выступления.",
+      "note": "",
+      "tags": [
+        "noun",
+        "everyday"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 1,
+        "intervalDays": 1,
+        "ease": 2.58,
+        "dueAt": 1773590687660,
+        "lastAt": 1773504287660
+      },
+      "leech": {
+        "wrong": 1,
+        "lapses": 0,
+        "seen": 2,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_revise_75534d52f6ff",
+      "en": "revise",
+      "ru": "повторять; пересматривать",
+      "ex": "I need to revise calculus before the test.",
+      "exRu": "Мне нужно повторить матан перед тестом.",
+      "note": "",
+      "tags": [
+        "verb",
+        "study",
+        "IELTS"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 1,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_be_aware_2793f0ad8f9c",
+      "en": "be aware",
+      "ru": "быть осведомлённым",
+      "ex": "You should be aware of the risks.",
+      "exRu": "Тебе следует быть осведомлённым о рисках.",
+      "note": "",
+      "tags": [
+        "phrase",
+        "general",
+        "IELTS"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 1,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_severe_0ab3e18e5726",
+      "en": "severe",
+      "ru": "серьёзный; суровый",
+      "ex": "The region faced severe weather conditions.",
+      "exRu": "Регион столкнулся с суровыми погодными условиями.",
+      "note": "",
+      "tags": [
+        "adj",
+        "general",
+        "IELTS"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_gaze_fa483d17b535",
+      "en": "gaze",
+      "ru": "пристально смотреть; взгляд",
+      "ex": "She fixed her gaze on the screen.",
+      "exRu": "Она пристально смотрела на экран.",
+      "note": "",
+      "tags": [
+        "noun",
+        "general"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_forlornly_17993ba1e566",
+      "en": "forlornly",
+      "ru": "печально; уныло",
+      "ex": "He stared forlornly out of the window.",
+      "exRu": "Он печально смотрел в окно.",
+      "note": "",
+      "tags": [
+        "adv",
+        "literary"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_bustling_c082184ce2c0",
+      "en": "bustling",
+      "ru": "оживлённый; полный суеты",
+      "ex": "It is a bustling market in the morning.",
+      "exRu": "Утром это оживлённый рынок.",
+      "note": "",
+      "tags": [
+        "adj",
+        "general"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 1,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_lens_8da174394425",
+      "en": "lens",
+      "ru": "линза",
+      "ex": "Clean the camera lens carefully.",
+      "exRu": "Осторожно очисти линзу камеры.",
+      "note": "",
+      "tags": [
+        "noun",
+        "everyday",
+        "technical"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_crowds_a498298c3b9d",
+      "en": "crowds",
+      "ru": "толпы",
+      "ex": "Crowds gathered outside the stadium.",
+      "exRu": "Толпы собрались у стадиона.",
+      "note": "",
+      "tags": [
+        "noun",
+        "general"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_recapture_1f6c186ae0db",
+      "en": "recapture",
+      "ru": "воссоздавать; возвращать",
+      "ex": "The film tries to recapture the mood of the 1990s.",
+      "exRu": "Фильм пытается воссоздать атмосферу 1990-х.",
+      "note": "",
+      "tags": [
+        "verb",
+        "general",
+        "academic"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_rendition_bb06bdb8b319",
+      "en": "rendition",
+      "ru": "исполнение; передача",
+      "ex": "Her rendition of the song was impressive.",
+      "exRu": "Её исполнение песни было впечатляющим.",
+      "note": "",
+      "tags": [
+        "noun",
+        "music",
+        "culture"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_confound_66b35825bbce",
+      "en": "confound",
+      "ru": "сбивать с толку",
+      "ex": "The results confounded the researchers.",
+      "exRu": "Результаты сбили исследователей с толку.",
+      "note": "",
+      "tags": [
+        "verb",
+        "academic",
+        "advanced"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_alter_c47c62938033",
+      "en": "alter",
+      "ru": "изменять",
+      "ex": "We had to alter the original plan.",
+      "exRu": "Нам пришлось изменить первоначальный план.",
+      "note": "",
+      "tags": [
+        "verb",
+        "general"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_disjuncture_707d0da6421b",
+      "en": "disjuncture",
+      "ru": "разрыв; несоответствие",
+      "ex": "There is a disjuncture between theory and practice.",
+      "exRu": "Между теорией и практикой есть разрыв.",
+      "note": "",
+      "tags": [
+        "noun",
+        "academic",
+        "advanced"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_deceit_d8d1e9f4d321",
+      "en": "deceit",
+      "ru": "обман",
+      "ex": "His success was built on deceit.",
+      "exRu": "Его успех был построен на обмане.",
+      "note": "",
+      "tags": [
+        "noun",
+        "general",
+        "formal"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_alienation_800354773ea4",
+      "en": "alienation",
+      "ru": "отчуждение",
+      "ex": "Social alienation can affect mental health.",
+      "exRu": "Социальное отчуждение может влиять на психическое здоровье.",
+      "note": "",
+      "tags": [
+        "noun",
+        "academic",
+        "psychology"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_adrift_1e585f3fca46",
+      "en": "adrift",
+      "ru": "потерянный; дрейфующий",
+      "ex": "After graduation, he felt adrift.",
+      "exRu": "После выпуска он чувствовал себя потерянным.",
+      "note": "",
+      "tags": [
+        "adj",
+        "general",
+        "literary"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 1,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_ream_25f4c8102c48",
+      "en": "ream",
+      "ru": "пачка бумаги",
+      "ex": "We ordered a ream of printer paper.",
+      "exRu": "Мы заказали пачку бумаги для принтера.",
+      "note": "",
+      "tags": [
+        "noun",
+        "everyday"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_ascertain_2ad48edcc7b7",
+      "en": "ascertain",
+      "ru": "установить; выяснить",
+      "ex": "The police tried to ascertain the facts.",
+      "exRu": "Полиция пыталась установить факты.",
+      "note": "",
+      "tags": [
+        "verb",
+        "formal",
+        "IELTS"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_wreck_325765b95bed",
+      "en": "wreck",
+      "ru": "крушение; разрушать",
+      "ex": "The storm wrecked several boats.",
+      "exRu": "Шторм разбил несколько лодок.",
+      "note": "",
+      "tags": [
+        "noun",
+        "general"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_trumpet_fbb8f9cc693b",
+      "en": "trumpet",
+      "ru": "труба; громко объявлять",
+      "ex": "The media trumpeted the news as a victory.",
+      "exRu": "СМИ громко объявили эту новость как победу.",
+      "note": "",
+      "tags": [
+        "noun",
+        "music",
+        "media"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_profound_f223844d84b4",
+      "en": "profound",
+      "ru": "глубокий",
+      "ex": "The book had a profound influence on me.",
+      "exRu": "Книга оказала на меня глубокое влияние.",
+      "note": "",
+      "tags": [
+        "adj",
+        "academic",
+        "IELTS"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_quiver_154f7d2c9ce1",
+      "en": "quiver",
+      "ru": "дрожать; колчан",
+      "ex": "His voice began to quiver.",
+      "exRu": "Его голос начал дрожать.",
+      "note": "",
+      "tags": [
+        "verb",
+        "general"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 1,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_inflect_ed75423cb8af",
+      "en": "inflect",
+      "ru": "изменять форму слова",
+      "ex": "Some languages inflect nouns for case.",
+      "exRu": "Некоторые языки изменяют существительные по падежам.",
+      "note": "",
+      "tags": [
+        "verb",
+        "linguistics",
+        "academic"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_prestigious_ffe00c1c120b",
+      "en": "prestigious",
+      "ru": "престижный",
+      "ex": "She studies at a prestigious university.",
+      "exRu": "Она учится в престижном университете.",
+      "note": "",
+      "tags": [
+        "adj",
+        "education",
+        "IELTS"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_perceived_eaa53cdf7825",
+      "en": "perceived",
+      "ru": "воспринимаемый",
+      "ex": "There is a perceived risk of failure.",
+      "exRu": "Есть воспринимаемый риск провала.",
+      "note": "",
+      "tags": [
+        "adj",
+        "academic"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_emphasise_d13da4bebff5",
+      "en": "emphasise",
+      "ru": "подчёркивать",
+      "ex": "The professor emphasised the key idea.",
+      "exRu": "Профессор подчеркнул ключевую идею.",
+      "note": "",
+      "tags": [
+        "verb",
+        "academic",
+        "IELTS"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_neglect_ed6253940e82",
+      "en": "neglect",
+      "ru": "пренебрегать; пренебрежение",
+      "ex": "Do not neglect basic security rules.",
+      "exRu": "Не пренебрегай базовыми правилами безопасности.",
+      "note": "",
+      "tags": [
+        "verb",
+        "general",
+        "IELTS"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_jazz_a7a1faae2eb0",
+      "en": "jazz",
+      "ru": "джаз",
+      "ex": "He listens to jazz every evening.",
+      "exRu": "Он слушает джаз каждый вечер.",
+      "note": "",
+      "tags": [
+        "noun",
+        "music"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_jam_session_fcda2568c86b",
+      "en": "jam session",
+      "ru": "джем-сейшн; импровизация",
+      "ex": "The band stayed for a late-night jam session.",
+      "exRu": "Группа осталась на ночной джем-сейшн.",
+      "note": "",
+      "tags": [
+        "noun",
+        "music"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_pantheon_21905fab8581",
+      "en": "pantheon",
+      "ru": "пантеон",
+      "ex": "She is part of the pantheon of great singers.",
+      "exRu": "Она входит в пантеон великих певцов.",
+      "note": "",
+      "tags": [
+        "noun",
+        "culture",
+        "advanced"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_renowned_4e5e8a1b12f9",
+      "en": "renowned",
+      "ru": "знаменитый",
+      "ex": "The city is renowned for its architecture.",
+      "exRu": "Город знаменит своей архитектурой.",
+      "note": "",
+      "tags": [
+        "adj",
+        "IELTS",
+        "academic"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_rollick_ad98b60bad9a",
+      "en": "rollick",
+      "ru": "шумно веселиться",
+      "ex": "The children rollicked in the yard.",
+      "exRu": "Дети шумно веселились во дворе.",
+      "note": "",
+      "tags": [
+        "verb",
+        "general",
+        "literary"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 1,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_forerunner_cb39bd5c0050",
+      "en": "forerunner",
+      "ru": "предшественник",
+      "ex": "This device was a forerunner of modern smartphones.",
+      "exRu": "Это устройство было предшественником современных смартфонов.",
+      "note": "",
+      "tags": [
+        "noun",
+        "academic",
+        "history"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_restrained_ee3e5019a36d",
+      "en": "restrained",
+      "ru": "сдержанный",
+      "ex": "His response was calm and restrained.",
+      "exRu": "Его ответ был спокойным и сдержанным.",
+      "note": "",
+      "tags": [
+        "adj",
+        "general"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_drums_b62dc6d40917",
+      "en": "drums",
+      "ru": "барабаны",
+      "ex": "The drums were too loud in the mix.",
+      "exRu": "Барабаны были слишком громкими в миксе.",
+      "note": "",
+      "tags": [
+        "noun",
+        "music"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_arrangement_2ac55dc107e1",
+      "en": "arrangement",
+      "ru": "аранжировка; организация",
+      "ex": "I liked the arrangement of the track.",
+      "exRu": "Мне понравилась аранжировка трека.",
+      "note": "",
+      "tags": [
+        "noun",
+        "music",
+        "general"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_acclaim_d66fb607f1c3",
+      "en": "acclaim",
+      "ru": "признание; восторженно хвалить",
+      "ex": "The film received critical acclaim.",
+      "exRu": "Фильм получил признание критиков.",
+      "note": "",
+      "tags": [
+        "noun",
+        "culture",
+        "formal"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_hindsight_42ba2ab2e75e",
+      "en": "hindsight",
+      "ru": "понимание задним числом",
+      "ex": "With hindsight, the decision was risky.",
+      "exRu": "Задним числом решение было рискованным.",
+      "note": "",
+      "tags": [
+        "noun",
+        "academic",
+        "IELTS"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_pivotal_eae6d7ebc2b4",
+      "en": "pivotal",
+      "ru": "ключевой",
+      "ex": "This was a pivotal moment in his career.",
+      "exRu": "Это был ключевой момент в его карьере.",
+      "note": "",
+      "tags": [
+        "adj",
+        "academic",
+        "IELTS"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_cementing_5b38fcd66a4f",
+      "en": "cementing",
+      "ru": "укрепляющий; закрепляющий",
+      "ex": "The agreement is cementing their partnership.",
+      "exRu": "Соглашение укрепляет их партнёрство.",
+      "note": "",
+      "tags": [
+        "verb",
+        "business",
+        "academic"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_breezy_958c28583941",
+      "en": "breezy",
+      "ru": "лёгкий; беззаботный",
+      "ex": "She gave a breezy answer.",
+      "exRu": "Она дала лёгкий, беззаботный ответ.",
+      "note": "",
+      "tags": [
+        "adj",
+        "general"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_ease_d88103d36a4c",
+      "en": "ease",
+      "ru": "лёгкость",
+      "ex": "He solved the task with ease.",
+      "exRu": "Он решил задачу с лёгкостью.",
+      "note": "",
+      "tags": [
+        "noun",
+        "general"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_turmoil_0330c57052d8",
+      "en": "turmoil",
+      "ru": "смятение; беспорядок",
+      "ex": "The country is in political turmoil.",
+      "exRu": "Страна находится в политическом смятении.",
+      "note": "",
+      "tags": [
+        "noun",
+        "academic",
+        "IELTS"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_stint_c98bf878fa7a",
+      "en": "stint",
+      "ru": "период работы",
+      "ex": "He did a short stint in marketing.",
+      "exRu": "Он недолго поработал в маркетинге.",
+      "note": "",
+      "tags": [
+        "noun",
+        "work",
+        "general"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_unravelling_a884a0182e0a",
+      "en": "unravelling",
+      "ru": "распутывание; разрушение",
+      "ex": "The case led to the unravelling of the scheme.",
+      "exRu": "Дело привело к раскрытию схемы.",
+      "note": "",
+      "tags": [
+        "noun",
+        "academic",
+        "advanced"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_ruptured_f9e4bb074477",
+      "en": "ruptured",
+      "ru": "разорванный",
+      "ex": "The pipe ruptured under pressure.",
+      "exRu": "Труба разорвалась под давлением.",
+      "note": "",
+      "tags": [
+        "adj",
+        "technical",
+        "medical"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_partnership_835f5d1eedc6",
+      "en": "partnership",
+      "ru": "партнёрство",
+      "ex": "The startup entered a partnership with a bank.",
+      "exRu": "Стартап вступил в партнёрство с банком.",
+      "note": "",
+      "tags": [
+        "noun",
+        "business",
+        "IELTS"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_frustrated_346996ccd561",
+      "en": "frustrated",
+      "ru": "разочарованный; раздражённый",
+      "ex": "He felt frustrated by the delay.",
+      "exRu": "Его раздражала задержка.",
+      "note": "",
+      "tags": [
+        "adj",
+        "general"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_descendants_88cc173acea1",
+      "en": "descendants",
+      "ru": "потомки",
+      "ex": "The house still belongs to his descendants.",
+      "exRu": "Дом до сих пор принадлежит его потомкам.",
+      "note": "",
+      "tags": [
+        "noun",
+        "history",
+        "general"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_derided_c579f68ee85c",
+      "en": "derided",
+      "ru": "высмеянный",
+      "ex": "The idea was derided at first.",
+      "exRu": "Сначала идею высмеяли.",
+      "note": "",
+      "tags": [
+        "verb",
+        "formal"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_corrupt_eb1d5fa26b72",
+      "en": "corrupt",
+      "ru": "коррумпированный",
+      "ex": "They exposed a corrupt official.",
+      "exRu": "Они разоблачили коррумпированного чиновника.",
+      "note": "",
+      "tags": [
+        "adj",
+        "politics",
+        "IELTS"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_denouncing_37eb7207643e",
+      "en": "denouncing",
+      "ru": "осуждение; публичное порицание",
+      "ex": "The speech focused on denouncing violence.",
+      "exRu": "Речь была сосредоточена на осуждении насилия.",
+      "note": "",
+      "tags": [
+        "noun",
+        "formal",
+        "politics"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 1,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_draught_369d7bf87ee0",
+      "en": "draught",
+      "ru": "сквозняк; засуха",
+      "ex": "Close the window — there is a draught.",
+      "exRu": "Закрой окно — тут сквозняк.",
+      "note": "",
+      "tags": [
+        "noun",
+        "general"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_relatives_53d930548973",
+      "en": "relatives",
+      "ru": "родственники",
+      "ex": "All my relatives came to the wedding.",
+      "exRu": "Все мои родственники пришли на свадьбу.",
+      "note": "",
+      "tags": [
+        "noun",
+        "general"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_admissible_e34aff001b0e",
+      "en": "admissible",
+      "ru": "допустимый",
+      "ex": "The evidence was ruled admissible in court.",
+      "exRu": "Суд признал доказательство допустимым.",
+      "note": "",
+      "tags": [
+        "adj",
+        "law",
+        "formal"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_commit_818e6d09ade0",
+      "en": "commit",
+      "ru": "совершать; брать обязательство",
+      "ex": "He committed a serious mistake.",
+      "exRu": "Он совершил серьёзную ошибку.",
+      "note": "",
+      "tags": [
+        "verb",
+        "general",
+        "IELTS"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 1,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_assess_a0ff9cee1eff",
+      "en": "assess",
+      "ru": "оценивать",
+      "ex": "We need to assess the damage first.",
+      "exRu": "Сначала нужно оценить ущерб.",
+      "note": "",
+      "tags": [
+        "verb",
+        "academic",
+        "IELTS"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_intrigued_6bbce1e11c1b",
+      "en": "intrigued",
+      "ru": "заинтригованный",
+      "ex": "I was intrigued by her question.",
+      "exRu": "Я был заинтригован её вопросом.",
+      "note": "",
+      "tags": [
+        "adj",
+        "general"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 1,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_private_investigat_b3a878611d6d",
+      "en": "private investigator",
+      "ru": "частный детектив",
+      "ex": "They hired a private investigator to follow the suspect.",
+      "exRu": "Они наняли частного детектива следить за подозреваемым.",
+      "note": "",
+      "tags": [
+        "phrase",
+        "crime",
+        "law"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_aliases_d5959f23abfa",
+      "en": "aliases",
+      "ru": "псевдонимы",
+      "ex": "The suspect used several aliases.",
+      "exRu": "Подозреваемый использовал несколько псевдонимов.",
+      "note": "",
+      "tags": [
+        "noun",
+        "crime",
+        "internet"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_perp_c5916d624f3e",
+      "en": "perp",
+      "ru": "преступник; подозреваемый",
+      "ex": "The cops finally found the perp.",
+      "exRu": "Копы наконец нашли преступника.",
+      "note": "",
+      "tags": [
+        "noun",
+        "slang",
+        "crime"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_bail_6c0dfdb8524c",
+      "en": "bail",
+      "ru": "залог; освободить под залог",
+      "ex": "He was released on bail.",
+      "exRu": "Его выпустили под залог.",
+      "note": "",
+      "tags": [
+        "noun",
+        "law",
+        "crime"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_accomplice_a2195487fec6",
+      "en": "accomplice",
+      "ru": "соучастник",
+      "ex": "The thief escaped with an accomplice.",
+      "exRu": "Вор сбежал с сообщником.",
+      "note": "",
+      "tags": [
+        "noun",
+        "crime",
+        "law"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_forensic_ad075bae0f50",
+      "en": "forensic",
+      "ru": "судебно-медицинский; криминалистический",
+      "ex": "The forensic team examined the scene.",
+      "exRu": "Криминалистическая группа осмотрела место происшествия.",
+      "note": "",
+      "tags": [
+        "adj",
+        "law",
+        "science"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 1,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_exonerated_90750e7b5cde",
+      "en": "exonerated",
+      "ru": "оправданный",
+      "ex": "He was exonerated after new evidence surfaced.",
+      "exRu": "Его оправдали после появления новых доказательств.",
+      "note": "",
+      "tags": [
+        "adj",
+        "law"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_get_a_handle_on_143108a0a3b0",
+      "en": "get a handle on",
+      "ru": "разобраться с чем-то",
+      "ex": "I need to get a handle on this topic before the exam.",
+      "exRu": "Мне нужно разобраться в этой теме до экзамена.",
+      "note": "",
+      "tags": [
+        "phrase",
+        "spoken",
+        "study"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_head_back_618620d6802e",
+      "en": "head back",
+      "ru": "возвращаться",
+      "ex": "We should head back home now.",
+      "exRu": "Нам пора возвращаться домой.",
+      "note": "",
+      "tags": [
+        "phrase",
+        "spoken"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_rake_in_3599ceb3e8ca",
+      "en": "rake in",
+      "ru": "загребать деньги; получать много",
+      "ex": "The company rakes in millions every year.",
+      "exRu": "Компания загребает миллионы каждый год.",
+      "note": "",
+      "tags": [
+        "phrase",
+        "spoken",
+        "business"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_offhand_c284bd9f9ade",
+      "en": "offhand",
+      "ru": "навскидку; небрежный",
+      "ex": "Offhand, I would say the answer is yes.",
+      "exRu": "Навскидку, я бы сказал, что ответ да.",
+      "note": "",
+      "tags": [
+        "adv",
+        "spoken"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_cozy_up_5e625850cd86",
+      "en": "cozy up",
+      "ru": "сблизиться; подлизаться",
+      "ex": "He tried to cozy up to the manager.",
+      "exRu": "Он пытался подлизаться к менеджеру.",
+      "note": "",
+      "tags": [
+        "phrase",
+        "spoken"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_i_owe_you_b4c19fc7262f",
+      "en": "I owe you",
+      "ru": "я тебе должен",
+      "ex": "Thanks for the help — I owe you.",
+      "exRu": "Спасибо за помощь — я тебе должен.",
+      "note": "",
+      "tags": [
+        "phrase",
+        "spoken"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 1,
+        "lapses": 0,
+        "seen": 1,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_envelopes_049dfaa5d546",
+      "en": "envelopes",
+      "ru": "конверты",
+      "ex": "Put the documents into two envelopes.",
+      "exRu": "Положи документы в два конверта.",
+      "note": "",
+      "tags": [
+        "noun",
+        "everyday"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_hammocks_421e46080617",
+      "en": "hammocks",
+      "ru": "гамаки",
+      "ex": "They slept in hammocks near the beach.",
+      "exRu": "Они спали в гамаках возле пляжа.",
+      "note": "",
+      "tags": [
+        "noun",
+        "everyday"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_sprinklers_0544343d32a7",
+      "en": "sprinklers",
+      "ru": "разбрызгиватели; спринклеры",
+      "ex": "The sprinklers turned on at dawn.",
+      "exRu": "Разбрызгиватели включились на рассвете.",
+      "note": "",
+      "tags": [
+        "noun",
+        "everyday",
+        "technical"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_carpenter_cc592f37a0c9",
+      "en": "carpenter",
+      "ru": "плотник",
+      "ex": "The carpenter repaired the wooden stairs.",
+      "exRu": "Плотник починил деревянную лестницу.",
+      "note": "",
+      "tags": [
+        "noun",
+        "jobs",
+        "everyday"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_merchandise_0b3237de7a60",
+      "en": "merchandise",
+      "ru": "товар; мерч",
+      "ex": "The shop sells official band merchandise.",
+      "exRu": "Магазин продаёт официальный мерч группы.",
+      "note": "",
+      "tags": [
+        "noun",
+        "business",
+        "everyday"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_obtain_e894c5dd5e20",
+      "en": "obtain",
+      "ru": "получать",
+      "ex": "You need a permit to obtain access.",
+      "exRu": "Тебе нужно разрешение, чтобы получить доступ.",
+      "note": "",
+      "tags": [
+        "verb",
+        "formal",
+        "IELTS"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_endeavor_1bf30926f6f9",
+      "en": "endeavor",
+      "ru": "попытка; стремление",
+      "ex": "The project was a difficult endeavor.",
+      "exRu": "Проект был сложной попыткой.",
+      "note": "",
+      "tags": [
+        "noun",
+        "formal",
+        "IELTS"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_discrete_95c1ce0cb434",
+      "en": "discrete",
+      "ru": "отдельный; дискретный",
+      "ex": "These are treated as discrete categories.",
+      "exRu": "Они рассматриваются как отдельные категории.",
+      "note": "",
+      "tags": [
+        "adj",
+        "math",
+        "academic"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_intercept_6af108083cd9",
+      "en": "intercept",
+      "ru": "перехватывать",
+      "ex": "The system can intercept suspicious traffic.",
+      "exRu": "Система может перехватывать подозрительный трафик.",
+      "note": "",
+      "tags": [
+        "verb",
+        "security",
+        "general"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_cushy_dde92e7914f7",
+      "en": "cushy",
+      "ru": "лёгкий; комфортный",
+      "ex": "He landed a cushy office job.",
+      "exRu": "Он получил лёгкую и комфортную офисную работу.",
+      "note": "",
+      "tags": [
+        "adj",
+        "spoken"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_resurrection_df05644703be",
+      "en": "resurrection",
+      "ru": "воскрешение; возрождение",
+      "ex": "The update led to the resurrection of the old project.",
+      "exRu": "Обновление привело к возрождению старого проекта.",
+      "note": "",
+      "tags": [
+        "noun",
+        "general",
+        "religion"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_desperate_afecf633d133",
+      "en": "desperate",
+      "ru": "отчаянный",
+      "ex": "They made a desperate attempt to win.",
+      "exRu": "Они сделали отчаянную попытку победить.",
+      "note": "",
+      "tags": [
+        "adj",
+        "general",
+        "IELTS"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_menace_d2a8ad025adc",
+      "en": "menace",
+      "ru": "угроза",
+      "ex": "Cybercrime is a growing menace.",
+      "exRu": "Киберпреступность — растущая угроза.",
+      "note": "",
+      "tags": [
+        "noun",
+        "general",
+        "IELTS"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_broad_43e95963a462",
+      "en": "broad",
+      "ru": "широкий",
+      "ex": "We need a broad overview first.",
+      "exRu": "Сначала нам нужен широкий обзор.",
+      "note": "",
+      "tags": [
+        "adj",
+        "general"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_loose_0dfee64756bc",
+      "en": "loose",
+      "ru": "свободный; незакреплённый",
+      "ex": "The screw is loose.",
+      "exRu": "Винт ослаблен.",
+      "note": "",
+      "tags": [
+        "adj",
+        "everyday"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_sore_fba1ddc0be53",
+      "en": "sore",
+      "ru": "болезненный",
+      "ex": "My legs are sore after training.",
+      "exRu": "У меня болят ноги после тренировки.",
+      "note": "",
+      "tags": [
+        "adj",
+        "health",
+        "everyday"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_cease_79c87750678e",
+      "en": "cease",
+      "ru": "прекращать",
+      "ex": "The company ceased operations last year.",
+      "exRu": "Компания прекратила деятельность в прошлом году.",
+      "note": "",
+      "tags": [
+        "verb",
+        "formal",
+        "IELTS"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 1,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_innocuous_24a484379ab9",
+      "en": "innocuous",
+      "ru": "безвредный",
+      "ex": "The comment seemed innocuous at first.",
+      "exRu": "Сначала комментарий казался безвредным.",
+      "note": "",
+      "tags": [
+        "adj",
+        "advanced",
+        "IELTS"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_affliction_0bc25911c43a",
+      "en": "affliction",
+      "ru": "страдание; недуг",
+      "ex": "The disease is a serious affliction.",
+      "exRu": "Болезнь — серьёзный недуг.",
+      "note": "",
+      "tags": [
+        "noun",
+        "medical",
+        "formal"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_decent_02a23d149738",
+      "en": "decent",
+      "ru": "приличный; достойный",
+      "ex": "He found a decent place to live.",
+      "exRu": "Он нашёл приличное место для жизни.",
+      "note": "",
+      "tags": [
+        "adj",
+        "general"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_descent_8c9db3e866d0",
+      "en": "descent",
+      "ru": "происхождение; спуск",
+      "ex": "She is of mixed descent.",
+      "exRu": "Она смешанного происхождения.",
+      "note": "",
+      "tags": [
+        "noun",
+        "general",
+        "formal"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 1,
+        "lapses": 0,
+        "seen": 1,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_ruckus_dd55d2ef1f42",
+      "en": "ruckus",
+      "ru": "шум; скандал",
+      "ex": "They caused a ruckus in the hallway.",
+      "exRu": "Они устроили шум в коридоре.",
+      "note": "",
+      "tags": [
+        "noun",
+        "spoken"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_miscreant_263531eadf59",
+      "en": "miscreant",
+      "ru": "негодяй; нарушитель",
+      "ex": "The guards chased the miscreant away.",
+      "exRu": "Охранники прогнали нарушителя.",
+      "note": "",
+      "tags": [
+        "noun",
+        "formal",
+        "advanced"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_overseas_b707263a0403",
+      "en": "overseas",
+      "ru": "за границей; за рубежом",
+      "ex": "He plans to study overseas.",
+      "exRu": "Он планирует учиться за границей.",
+      "note": "",
+      "tags": [
+        "adv",
+        "general"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 1,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_bust_71f900ad2168",
+      "en": "bust",
+      "ru": "арест; разорение; провал",
+      "ex": "The raid turned into a major drug bust.",
+      "exRu": "Рейд превратился в крупный арест наркоторговцев.",
+      "note": "",
+      "tags": [
+        "noun",
+        "slang",
+        "crime"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_acoustic_abf3c9d4972e",
+      "en": "acoustic",
+      "ru": "акустический",
+      "ex": "I prefer acoustic guitar versions.",
+      "exRu": "Я предпочитаю акустические версии на гитаре.",
+      "note": "",
+      "tags": [
+        "adj",
+        "music"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_missiles_2cd423aee590",
+      "en": "missiles",
+      "ru": "ракеты",
+      "ex": "The report mentioned long-range missiles.",
+      "exRu": "В отчёте упоминались ракеты большой дальности.",
+      "note": "",
+      "tags": [
+        "noun",
+        "military"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_prying_02428616357f",
+      "en": "prying",
+      "ru": "любопытствующий; назойливый",
+      "ex": "He asked too many prying questions.",
+      "exRu": "Он задавал слишком много назойливых вопросов.",
+      "note": "",
+      "tags": [
+        "adj",
+        "general"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_precinct_48c29bafdf06",
+      "en": "precinct",
+      "ru": "полицейский участок; округ",
+      "ex": "They took him to the precinct for questioning.",
+      "exRu": "Его отвезли в участок на допрос.",
+      "note": "",
+      "tags": [
+        "noun",
+        "law",
+        "crime"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_retire_3a91ef865a28",
+      "en": "retire",
+      "ru": "уходить на пенсию",
+      "ex": "My father plans to retire at sixty-five.",
+      "exRu": "Мой отец планирует выйти на пенсию в шестьдесят пять.",
+      "note": "",
+      "tags": [
+        "verb",
+        "general"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_figuratively_d54b5e3cd132",
+      "en": "figuratively",
+      "ru": "образно",
+      "ex": "I was figuratively drowning in homework.",
+      "exRu": "Я образно тонул в домашке.",
+      "note": "",
+      "tags": [
+        "adv",
+        "general"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 1,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_slings_8ecccb28d2a7",
+      "en": "slings",
+      "ru": "пращи; ремни; перевязи",
+      "ex": "The medics used slings to support the arms.",
+      "exRu": "Медики использовали перевязи для поддержки рук.",
+      "note": "",
+      "tags": [
+        "noun",
+        "medical",
+        "general"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_remnant_e142bfbab2dd",
+      "en": "remnant",
+      "ru": "остаток",
+      "ex": "Only a remnant of the wall remained.",
+      "exRu": "От стены остался лишь остаток.",
+      "note": "",
+      "tags": [
+        "noun",
+        "general",
+        "formal"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_pal_9d2e6798eb0e",
+      "en": "pal",
+      "ru": "приятель; друг",
+      "ex": "He is an old pal from school.",
+      "exRu": "Он мой старый приятель со школы.",
+      "note": "",
+      "tags": [
+        "noun",
+        "spoken"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_dumped_bd3b406dacd6",
+      "en": "dumped",
+      "ru": "выбросил; бросил",
+      "ex": "She dumped the old files yesterday.",
+      "exRu": "Она вчера выбросила старые файлы.",
+      "note": "",
+      "tags": [
+        "verb",
+        "spoken",
+        "general"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_scotch_f401158004f2",
+      "en": "scotch",
+      "ru": "виски; пресечь",
+      "ex": "The company scotched the rumor quickly.",
+      "exRu": "Компания быстро пресекла слух.",
+      "note": "",
+      "tags": [
+        "noun",
+        "general",
+        "advanced"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_gear_0cc9dfde5af2",
+      "en": "gear",
+      "ru": "снаряжение; оборудование",
+      "ex": "Pack all your hiking gear.",
+      "exRu": "Собери всё своё снаряжение для похода.",
+      "note": "",
+      "tags": [
+        "noun",
+        "everyday"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_debt_cb72c80f96ce",
+      "en": "debt",
+      "ru": "долг",
+      "ex": "He is trying to pay off his debt.",
+      "exRu": "Он пытается выплатить свой долг.",
+      "note": "",
+      "tags": [
+        "noun",
+        "finance",
+        "general"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_haste_5189b9a5e736",
+      "en": "haste",
+      "ru": "спешка",
+      "ex": "In his haste, he forgot the keys.",
+      "exRu": "В спешке он забыл ключи.",
+      "note": "",
+      "tags": [
+        "noun",
+        "general"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_grace_70504ff6d131",
+      "en": "grace",
+      "ru": "грация; милость",
+      "ex": "She moved with grace across the stage.",
+      "exRu": "Она двигалась по сцене с грацией.",
+      "note": "",
+      "tags": [
+        "noun",
+        "general"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_firm_2e67c7a2308d",
+      "en": "firm",
+      "ru": "твёрдый; фирма",
+      "ex": "We need a firm answer by tomorrow.",
+      "exRu": "Нам нужен твёрдый ответ к завтрашнему дню.",
+      "note": "",
+      "tags": [
+        "adj",
+        "general",
+        "business"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 1,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_grief_34e439c3c25c",
+      "en": "grief",
+      "ru": "горе",
+      "ex": "She was overcome with grief.",
+      "exRu": "Её переполнило горе.",
+      "note": "",
+      "tags": [
+        "noun",
+        "emotions"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_poking_00778950509f",
+      "en": "poking",
+      "ru": "тыкание; тыкая",
+      "ex": "Stop poking the screen so hard.",
+      "exRu": "Перестань так сильно тыкать в экран.",
+      "note": "",
+      "tags": [
+        "verb",
+        "general"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_sullying_60dc087e38b2",
+      "en": "sullying",
+      "ru": "осквернение; порча репутации",
+      "ex": "They accused him of sullying the family name.",
+      "exRu": "Его обвинили в том, что он запятнал фамилию семьи.",
+      "note": "",
+      "tags": [
+        "verb",
+        "formal"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_stellar_66ba6abaccc7",
+      "en": "stellar",
+      "ru": "выдающийся; звёздный",
+      "ex": "She did a stellar job on the project.",
+      "exRu": "Она блестяще справилась с проектом.",
+      "note": "",
+      "tags": [
+        "adj",
+        "general",
+        "spoken"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_misdemeanor_2a688b4cc173",
+      "en": "misdemeanor",
+      "ru": "правонарушение; проступок",
+      "ex": "He was charged with a misdemeanor.",
+      "exRu": "Его обвинили в правонарушении.",
+      "note": "",
+      "tags": [
+        "noun",
+        "law"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_switchblade_c2fa87ffe385",
+      "en": "switchblade",
+      "ru": "складной нож с выкидным лезвием",
+      "ex": "The police found a switchblade in his pocket.",
+      "exRu": "Полиция нашла у него в кармане выкидной нож.",
+      "note": "",
+      "tags": [
+        "noun",
+        "crime",
+        "objects"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_ambush_07fd2f1301b4",
+      "en": "ambush",
+      "ru": "засада; устроить засаду",
+      "ex": "The soldiers walked into an ambush.",
+      "exRu": "Солдаты попали в засаду.",
+      "note": "",
+      "tags": [
+        "noun",
+        "military",
+        "general"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 1,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_chump_278f70b46692",
+      "en": "chump",
+      "ru": "простак; лох",
+      "ex": "Do not treat me like a chump.",
+      "exRu": "Не считай меня лохом.",
+      "note": "",
+      "tags": [
+        "noun",
+        "slang"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_spooked_3eec360e2954",
+      "en": "spooked",
+      "ru": "испуганный",
+      "ex": "The noise spooked the horses.",
+      "exRu": "Шум напугал лошадей.",
+      "note": "",
+      "tags": [
+        "verb",
+        "spoken",
+        "general"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_jammed_him_73dfb017442c",
+      "en": "jammed him",
+      "ru": "зажал его; прижал его",
+      "ex": "The crowd jammed him against the wall.",
+      "exRu": "Толпа прижала его к стене.",
+      "note": "Значение сильно зависит от контекста.",
+      "tags": [
+        "phrase",
+        "spoken"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_rap_f2472fcb320e",
+      "en": "rap",
+      "ru": "обвинение; рэп",
+      "ex": "He already had a criminal rap sheet.",
+      "exRu": "У него уже было криминальное досье.",
+      "note": "Многозначное слово.",
+      "tags": [
+        "noun",
+        "crime",
+        "music"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_vicious_cb52142b0a5a",
+      "en": "vicious",
+      "ru": "жестокий; злобный",
+      "ex": "It was a vicious attack.",
+      "exRu": "Это было жестокое нападение.",
+      "note": "",
+      "tags": [
+        "adj",
+        "general",
+        "crime"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_liability_89e86c8c445d",
+      "en": "liability",
+      "ru": "обязательство; обуза; ответственность",
+      "ex": "That old system has become a liability.",
+      "exRu": "Эта старая система стала обузой.",
+      "note": "",
+      "tags": [
+        "noun",
+        "business",
+        "law"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_don_t_spike_the_ba_22c023bc5d0b",
+      "en": "don't spike the ball",
+      "ru": "не празднуй слишком рано; не хвастайся победой",
+      "ex": "We have not finished yet, so do not spike the ball.",
+      "exRu": "Мы ещё не закончили, так что не празднуй раньше времени.",
+      "note": "",
+      "tags": [
+        "phrase",
+        "idiom",
+        "spoken"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_luring_d8cfbcc28ce3",
+      "en": "luring",
+      "ru": "заманивание; приманивание",
+      "ex": "They were accused of luring victims online.",
+      "exRu": "Их обвинили в заманивании жертв в интернете.",
+      "note": "",
+      "tags": [
+        "noun",
+        "crime",
+        "general"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_grunt_175d2297465a",
+      "en": "grunt",
+      "ru": "ворчать; grunt — рядовой работяга",
+      "ex": "He let out a grunt and lifted the box.",
+      "exRu": "Он хмыкнул и поднял коробку.",
+      "note": "",
+      "tags": [
+        "noun",
+        "spoken"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_cutlet_48d25ed9755d",
+      "en": "cutlet",
+      "ru": "котлета",
+      "ex": "I ordered a chicken cutlet for lunch.",
+      "exRu": "Я заказал куриную котлету на обед.",
+      "note": "",
+      "tags": [
+        "noun",
+        "food"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 1,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_vending_machine_ce6221987bf2",
+      "en": "vending machine",
+      "ru": "торговый автомат",
+      "ex": "I bought water from the vending machine.",
+      "exRu": "Я купил воду в торговом автомате.",
+      "note": "",
+      "tags": [
+        "phrase",
+        "everyday"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_barely_b5c6e1503121",
+      "en": "barely",
+      "ru": "едва",
+      "ex": "I could barely hear you.",
+      "exRu": "Я едва тебя слышал.",
+      "note": "",
+      "tags": [
+        "adv",
+        "general"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_conspiracy_9c4ab6d009d3",
+      "en": "conspiracy",
+      "ru": "заговор",
+      "ex": "They discussed a possible conspiracy.",
+      "exRu": "Они обсуждали возможный заговор.",
+      "note": "",
+      "tags": [
+        "noun",
+        "crime",
+        "politics"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_impunity_a89c4d29fd58",
+      "en": "impunity",
+      "ru": "безнаказанность",
+      "ex": "They acted with impunity for years.",
+      "exRu": "Они годами действовали безнаказанно.",
+      "note": "",
+      "tags": [
+        "noun",
+        "formal",
+        "law"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_patch_3c1e5c6c6c94",
+      "en": "patch",
+      "ru": "заплатка; патч",
+      "ex": "Install the latest security patch.",
+      "exRu": "Установи последний патч безопасности.",
+      "note": "",
+      "tags": [
+        "noun",
+        "IT",
+        "general"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 1,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_appeal_e1d6d96e387d",
+      "en": "appeal",
+      "ru": "апелляция; привлекательность; обращаться",
+      "ex": "The lawyer filed an appeal.",
+      "exRu": "Юрист подал апелляцию.",
+      "note": "",
+      "tags": [
+        "noun",
+        "law",
+        "general"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_savor_5940f85451a2",
+      "en": "savor",
+      "ru": "смаковать; наслаждаться",
+      "ex": "Try to savor the moment.",
+      "exRu": "Постарайся насладиться моментом.",
+      "note": "",
+      "tags": [
+        "verb",
+        "general"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 1,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_colonel_fdd37e079940",
+      "en": "colonel",
+      "ru": "полковник",
+      "ex": "The colonel addressed the troops.",
+      "exRu": "Полковник обратился к войскам.",
+      "note": "",
+      "tags": [
+        "noun",
+        "military"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 1,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_relieved_of_the_du_8a69a10a0d4b",
+      "en": "relieved of the duty",
+      "ru": "освобождён от обязанностей",
+      "ex": "He was relieved of the duty after the incident.",
+      "exRu": "После инцидента его освободили от обязанностей.",
+      "note": "",
+      "tags": [
+        "phrase",
+        "formal",
+        "work"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_dismissed_71feaa762b00",
+      "en": "dismissed",
+      "ru": "уволенный; отклонённый",
+      "ex": "The case was dismissed by the court.",
+      "exRu": "Суд отклонил дело.",
+      "note": "",
+      "tags": [
+        "verb",
+        "law",
+        "work"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_scrubs_3982ddb56829",
+      "en": "scrubs",
+      "ru": "медицинская форма",
+      "ex": "The surgeon changed into scrubs.",
+      "exRu": "Хирург переоделся в медицинскую форму.",
+      "note": "",
+      "tags": [
+        "noun",
+        "medical",
+        "everyday"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_inflated_15a9896e133c",
+      "en": "inflated",
+      "ru": "завышенный; надутый",
+      "ex": "The prices look inflated.",
+      "exRu": "Цены выглядят завышенными.",
+      "note": "",
+      "tags": [
+        "adj",
+        "economics",
+        "general"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_contingency_9b66d4bf42ee",
+      "en": "contingency",
+      "ru": "непредвиденное обстоятельство; резервный план",
+      "ex": "We need a contingency plan.",
+      "exRu": "Нам нужен резервный план.",
+      "note": "",
+      "tags": [
+        "noun",
+        "business",
+        "IELTS"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_tug_99dd04d8f2eb",
+      "en": "tug",
+      "ru": "тянуть; рывок",
+      "ex": "He gave the rope a sharp tug.",
+      "exRu": "Он резко дёрнул за верёвку.",
+      "note": "",
+      "tags": [
+        "noun",
+        "general"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_cohort_37c61759b742",
+      "en": "cohort",
+      "ru": "группа; когорта",
+      "ex": "The 2026 cohort starts in September.",
+      "exRu": "Набор 2026 года начинается в сентябре.",
+      "note": "",
+      "tags": [
+        "noun",
+        "academic",
+        "business"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_slit_9e5c85672680",
+      "en": "slit",
+      "ru": "щель; разрез",
+      "ex": "Light came through a narrow slit.",
+      "exRu": "Свет проходил через узкую щель.",
+      "note": "",
+      "tags": [
+        "noun",
+        "general"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 1,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_jugular_670d1c48f680",
+      "en": "jugular",
+      "ru": "яремный",
+      "ex": "The doctor checked the jugular vein.",
+      "exRu": "Врач проверил яремную вену.",
+      "note": "",
+      "tags": [
+        "adj",
+        "medical"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_feckless_12de71fd3f77",
+      "en": "feckless",
+      "ru": "беспомощный; безответственный",
+      "ex": "He seemed too feckless to manage the team.",
+      "exRu": "Он казался слишком безответственным, чтобы управлять командой.",
+      "note": "",
+      "tags": [
+        "adj",
+        "advanced"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_autopsy_f2d6abd6c50d",
+      "en": "autopsy",
+      "ru": "вскрытие",
+      "ex": "The autopsy confirmed the cause of death.",
+      "exRu": "Вскрытие подтвердило причину смерти.",
+      "note": "",
+      "tags": [
+        "noun",
+        "medical",
+        "law"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_buzzsaw_aae4b82f686b",
+      "en": "buzzsaw",
+      "ru": "циркулярная пила; нечто очень опасное",
+      "ex": "The team ran into a buzzsaw in the final.",
+      "exRu": "Команда наткнулась на очень жёсткое препятствие в финале.",
+      "note": "",
+      "tags": [
+        "noun",
+        "general",
+        "idiom"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    },
+    {
+      "id": "c_i_whet_my_beak_c3dbbd38c9b5",
+      "en": "i whet my beak",
+      "ru": "заморить червячка; слегка перекусить / попробовать",
+      "ex": "Let's just whet our beaks before dinner.",
+      "exRu": "Давай слегка перекусим перед ужином.",
+      "note": "Добавлено как исправление вероятной опечатки 'I wet by beak'.",
+      "tags": [
+        "idiom",
+        "spoken"
+      ],
+      "deck": "General",
+      "collocations": "",
+      "irregular": "whet — whetted/whet — whetted/whet",
+      "alts": [],
+      "createdAt": 1773007092134,
+      "srs": {
+        "reps": 0,
+        "intervalDays": 0,
+        "ease": 2.5,
+        "dueAt": 1773007092134,
+        "lastAt": 0
+      },
+      "leech": {
+        "wrong": 0,
+        "lapses": 0,
+        "seen": 0,
+        "isLeech": false
+      }
+    }
+  ]
+}
